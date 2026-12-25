@@ -2772,1497 +2772,1506 @@
     "startLine": 109
   },
   {
-    "endLine": 137,
+    "endLine": 133,
+    "file": "src/lib/types.ts",
+    "jsdoc": "Internal retained valuation revision; not a public valuation response.",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountValuationRevision",
+    "signature": "export interface AccountValuationRevision",
+    "startLine": 119
+  },
+  {
+    "endLine": 154,
     "file": "src/lib/types.ts",
     "jsdoc": "Retained split action mirror for internal accounting types.",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitAction",
     "signature": "export interface AccountSplitAction",
-    "startLine": 119
+    "startLine": 136
   },
   {
-    "endLine": 151,
+    "endLine": 168,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitReversal",
     "signature": "export interface AccountSplitReversal",
-    "startLine": 139
+    "startLine": 156
   },
   {
-    "endLine": 159,
+    "endLine": 176,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitParcelEffect",
     "signature": "export interface AccountSplitParcelEffect",
-    "startLine": 153
+    "startLine": 170
   },
   {
-    "endLine": 165,
+    "endLine": 182,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ApiErrorResponse",
     "signature": "export interface ApiErrorResponse",
-    "startLine": 161
+    "startLine": 178
   },
   {
-    "endLine": 174,
+    "endLine": 191,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "UserProfile",
     "signature": "export interface UserProfile",
-    "startLine": 167
+    "startLine": 184
   },
   {
-    "endLine": 181,
+    "endLine": 198,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "UpdateUserProfilePayload",
     "signature": "export interface UpdateUserProfilePayload",
-    "startLine": 176
+    "startLine": 193
   },
   {
-    "endLine": 205,
+    "endLine": 222,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "TaxReportLineItem",
     "signature": "export interface TaxReportLineItem",
-    "startLine": 183
+    "startLine": 200
   },
   {
-    "endLine": 228,
+    "endLine": 245,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "TaxReport",
     "signature": "export interface TaxReport",
-    "startLine": 207
+    "startLine": 224
   },
   {
-    "endLine": 231,
+    "endLine": 248,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "CloseReason",
     "signature": "export type CloseReason = 'STOP_LOSS' | 'TARGET' | 'MANUAL' | 'OTHER';",
-    "startLine": 231
+    "startLine": 248
   },
   {
-    "endLine": 266,
+    "endLine": 283,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ClosedTrade",
     "signature": "export interface ClosedTrade",
-    "startLine": 237
-  },
-  {
-    "endLine": 274,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "LiveSaleCorrectionMetadata",
-    "signature": "export interface LiveSaleCorrectionMetadata",
-    "startLine": 268
-  },
-  {
-    "endLine": 282,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "LiveImportedExecutionCorrectionMetadata",
-    "signature": "export interface LiveImportedExecutionCorrectionMetadata extends LiveSaleCorrectionMetadata",
-    "startLine": 276
-  },
-  {
-    "endLine": 284,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "LiveImportedExecutionCorrectionInput",
-    "signature": "export type LiveImportedExecutionCorrectionInput = DraftSaleCorrectionInput;",
-    "startLine": 284
+    "startLine": 254
   },
   {
     "endLine": 291,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "LiveAcquisitionCorrectionMetadata",
-    "signature": "export interface LiveAcquisitionCorrectionMetadata extends LiveSaleCorrectionMetadata",
-    "startLine": 286
+    "name": "LiveSaleCorrectionMetadata",
+    "signature": "export interface LiveSaleCorrectionMetadata",
+    "startLine": 285
   },
   {
-    "endLine": 298,
+    "endLine": 299,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "LiveImportedExecutionCorrectionMetadata",
+    "signature": "export interface LiveImportedExecutionCorrectionMetadata extends LiveSaleCorrectionMetadata",
+    "startLine": 293
+  },
+  {
+    "endLine": 301,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "TypeAliasDeclaration",
+    "name": "LiveImportedExecutionCorrectionInput",
+    "signature": "export type LiveImportedExecutionCorrectionInput = DraftSaleCorrectionInput;",
+    "startLine": 301
+  },
+  {
+    "endLine": 308,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "LiveAcquisitionCorrectionMetadata",
+    "signature": "export interface LiveAcquisitionCorrectionMetadata extends LiveSaleCorrectionMetadata",
+    "startLine": 303
+  },
+  {
+    "endLine": 315,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ManualTradeVoidInput",
     "signature": "export interface ManualTradeVoidInput",
-    "startLine": 293
-  },
-  {
-    "endLine": 309,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ManualTradeVoidRecord",
-    "signature": "export interface ManualTradeVoidRecord",
-    "startLine": 300
-  },
-  {
-    "endLine": 316,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ManualTradeVoidsPage",
-    "signature": "export interface ManualTradeVoidsPage",
-    "startLine": 311
+    "startLine": 310
   },
   {
     "endLine": 326,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "ClosedTradesQuery",
-    "signature": "export interface ClosedTradesQuery",
-    "startLine": 320
+    "name": "ManualTradeVoidRecord",
+    "signature": "export interface ManualTradeVoidRecord",
+    "startLine": 317
   },
   {
-    "endLine": 331,
+    "endLine": 333,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ManualTradeVoidsPage",
+    "signature": "export interface ManualTradeVoidsPage",
+    "startLine": 328
+  },
+  {
+    "endLine": 343,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ClosedTradesQuery",
+    "signature": "export interface ClosedTradesQuery",
+    "startLine": 337
+  },
+  {
+    "endLine": 348,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ClosedTradesPage",
     "signature": "export interface ClosedTradesPage",
-    "startLine": 328
+    "startLine": 345
   },
   {
-    "endLine": 340,
+    "endLine": 357,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "TaxReportUsage",
     "signature": "export interface TaxReportUsage",
-    "startLine": 335
+    "startLine": 352
   },
   {
-    "endLine": 342,
+    "endLine": 359,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "TaxReportPositionUsage",
     "signature": "export type TaxReportPositionUsage = Record<string, TaxReportUsage[]>;",
-    "startLine": 342
+    "startLine": 359
   },
   {
-    "endLine": 351,
+    "endLine": 368,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "StatisticsFilters",
     "signature": "export interface StatisticsFilters",
-    "startLine": 344
+    "startLine": 361
   },
   {
-    "endLine": 366,
+    "endLine": 383,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "StatisticsSummary",
     "signature": "export interface StatisticsSummary",
-    "startLine": 353
+    "startLine": 370
   },
   {
-    "endLine": 372,
+    "endLine": 389,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "StatisticsTimeSeriesPoint",
     "signature": "export interface StatisticsTimeSeriesPoint",
-    "startLine": 368
+    "startLine": 385
   },
   {
-    "endLine": 378,
+    "endLine": 395,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "StatisticsTimeSeries",
     "signature": "export interface StatisticsTimeSeries",
-    "startLine": 374
-  },
-  {
-    "endLine": 384,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "StatisticsHistogramBucket",
-    "signature": "export interface StatisticsHistogramBucket",
-    "startLine": 380
-  },
-  {
-    "endLine": 391,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "StatisticsDistributions",
-    "signature": "export interface StatisticsDistributions",
-    "startLine": 386
+    "startLine": 391
   },
   {
     "endLine": 401,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "StatisticsRisk",
-    "signature": "export interface StatisticsRisk",
-    "startLine": 393
+    "name": "StatisticsHistogramBucket",
+    "signature": "export interface StatisticsHistogramBucket",
+    "startLine": 397
   },
   {
-    "endLine": 407,
+    "endLine": 408,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "StatisticsDistributions",
+    "signature": "export interface StatisticsDistributions",
+    "startLine": 403
+  },
+  {
+    "endLine": 418,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "StatisticsRisk",
+    "signature": "export interface StatisticsRisk",
+    "startLine": 410
+  },
+  {
+    "endLine": 424,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "StatisticsBreakdownBy",
     "signature": "export type StatisticsBreakdownBy = | 'account' | 'exchange' | 'assetType' | 'industry';",
-    "startLine": 403
+    "startLine": 420
   },
   {
-    "endLine": 412,
+    "endLine": 429,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "StatisticsBreakdownMetric",
     "signature": "export type StatisticsBreakdownMetric = | 'marketValue' | 'realizedPnL' | 'totalPnL';",
-    "startLine": 409
+    "startLine": 426
   },
   {
-    "endLine": 420,
+    "endLine": 437,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "StatisticsBreakdownRow",
     "signature": "export interface StatisticsBreakdownRow",
-    "startLine": 414
+    "startLine": 431
   },
   {
-    "endLine": 425,
+    "endLine": 442,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "StatisticsBreakdownsResponse",
     "signature": "export interface StatisticsBreakdownsResponse",
-    "startLine": 422
-  },
-  {
-    "endLine": 440,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "StatisticsClosedTradeRow",
-    "signature": "export interface StatisticsClosedTradeRow",
-    "startLine": 427
-  },
-  {
-    "endLine": 446,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "StatisticsClosedTradesSortBy",
-    "signature": "export type StatisticsClosedTradesSortBy = | 'closeDate' | 'pnl' | 'returnPct' | 'holdingDays';",
-    "startLine": 442
-  },
-  {
-    "endLine": 448,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "StatisticsClosedTradesSortDir",
-    "signature": "export type StatisticsClosedTradesSortDir = 'asc' | 'desc';",
-    "startLine": 448
+    "startLine": 439
   },
   {
     "endLine": 457,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "StatisticsClosedTradesResponse",
-    "signature": "export interface StatisticsClosedTradesResponse",
-    "startLine": 450
+    "name": "StatisticsClosedTradeRow",
+    "signature": "export interface StatisticsClosedTradeRow",
+    "startLine": 444
+  },
+  {
+    "endLine": 463,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "TypeAliasDeclaration",
+    "name": "StatisticsClosedTradesSortBy",
+    "signature": "export type StatisticsClosedTradesSortBy = | 'closeDate' | 'pnl' | 'returnPct' | 'holdingDays';",
+    "startLine": 459
+  },
+  {
+    "endLine": 465,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "TypeAliasDeclaration",
+    "name": "StatisticsClosedTradesSortDir",
+    "signature": "export type StatisticsClosedTradesSortDir = 'asc' | 'desc';",
+    "startLine": 465
   },
   {
     "endLine": 474,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "ScreenerResult",
-    "signature": "export interface ScreenerResult",
-    "startLine": 461
+    "name": "StatisticsClosedTradesResponse",
+    "signature": "export interface StatisticsClosedTradesResponse",
+    "startLine": 467
   },
   {
-    "endLine": 476,
+    "endLine": 491,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ScreenerResult",
+    "signature": "export interface ScreenerResult",
+    "startLine": 478
+  },
+  {
+    "endLine": 493,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "ScreenerMode",
     "signature": "export type ScreenerMode = 'symbol' | 'filter';",
-    "startLine": 476
-  },
-  {
-    "endLine": 489,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ScreenerFilters",
-    "signature": "export interface ScreenerFilters",
-    "startLine": 478
-  },
-  {
-    "endLine": 498,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "UpcomingDividend",
-    "signature": "export interface UpcomingDividend",
-    "startLine": 491
+    "startLine": 493
   },
   {
     "endLine": 506,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "SavedScreen",
-    "signature": "export interface SavedScreen",
-    "startLine": 500
+    "name": "ScreenerFilters",
+    "signature": "export interface ScreenerFilters",
+    "startLine": 495
   },
   {
-    "endLine": 514,
+    "endLine": 515,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "UpcomingDividend",
+    "signature": "export interface UpcomingDividend",
+    "startLine": 508
+  },
+  {
+    "endLine": 523,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "SavedScreen",
+    "signature": "export interface SavedScreen",
+    "startLine": 517
+  },
+  {
+    "endLine": 531,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "Watchlist",
     "signature": "export interface Watchlist",
-    "startLine": 508
+    "startLine": 525
   },
   {
-    "endLine": 526,
+    "endLine": 543,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "WatchlistItem",
     "signature": "export interface WatchlistItem",
-    "startLine": 516
+    "startLine": 533
   },
   {
-    "endLine": 530,
+    "endLine": 547,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "WatchlistDetail",
     "signature": "export interface WatchlistDetail extends Watchlist",
-    "startLine": 528
-  },
-  {
-    "endLine": 540,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AddWatchlistItemPayload",
-    "signature": "export interface AddWatchlistItemPayload",
-    "startLine": 532
-  },
-  {
-    "endLine": 544,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "ImportSource",
-    "signature": "export type ImportSource = 'KRAKEN';",
-    "startLine": 544
-  },
-  {
-    "endLine": 550,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "ImportBatchStatus",
-    "signature": "export type ImportBatchStatus = | 'PENDING_REVIEW' | 'PARTIALLY_APPLIED' | 'COMMITTED' | 'DISCARDED' | 'FAILED';",
     "startLine": 545
-  },
-  {
-    "endLine": 556,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "ImportedEventStatus",
-    "signature": "export type ImportedEventStatus = | 'PENDING' | 'DEFERRED' | 'APPLIED' | 'SKIPPED' | 'DUPLICATE';",
-    "startLine": 551
   },
   {
     "endLine": 557,
     "file": "src/lib/types.ts",
     "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AddWatchlistItemPayload",
+    "signature": "export interface AddWatchlistItemPayload",
+    "startLine": 549
+  },
+  {
+    "endLine": 561,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "TypeAliasDeclaration",
+    "name": "ImportSource",
+    "signature": "export type ImportSource = 'KRAKEN';",
+    "startLine": 561
+  },
+  {
+    "endLine": 567,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "TypeAliasDeclaration",
+    "name": "ImportBatchStatus",
+    "signature": "export type ImportBatchStatus = | 'PENDING_REVIEW' | 'PARTIALLY_APPLIED' | 'COMMITTED' | 'DISCARDED' | 'FAILED';",
+    "startLine": 562
+  },
+  {
+    "endLine": 573,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "TypeAliasDeclaration",
+    "name": "ImportedEventStatus",
+    "signature": "export type ImportedEventStatus = | 'PENDING' | 'DEFERRED' | 'APPLIED' | 'SKIPPED' | 'DUPLICATE';",
+    "startLine": 568
+  },
+  {
+    "endLine": 574,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "ImportQuoteCurrency",
     "signature": "export type ImportQuoteCurrency = 'AUD' | 'USD';",
-    "startLine": 557
+    "startLine": 574
   },
   {
-    "endLine": 570,
+    "endLine": 587,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportBatch",
     "signature": "export interface ImportBatch",
-    "startLine": 559
+    "startLine": 576
   },
   {
-    "endLine": 576,
+    "endLine": 593,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportFilePayload",
     "signature": "export interface ImportFilePayload",
-    "startLine": 572
+    "startLine": 589
   },
   {
-    "endLine": 592,
+    "endLine": 609,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportPlannedParcel",
     "signature": "export interface ImportPlannedParcel",
-    "startLine": 578
+    "startLine": 595
   },
   {
-    "endLine": 601,
+    "endLine": 618,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportPlannedAllocation",
     "signature": "export interface ImportPlannedAllocation",
-    "startLine": 594
+    "startLine": 611
   },
   {
-    "endLine": 608,
+    "endLine": 625,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportEligibleParcel",
     "signature": "export interface ImportEligibleParcel",
-    "startLine": 603
-  },
-  {
-    "endLine": 610,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "ImportCloseReason",
-    "signature": "export type ImportCloseReason = CloseReason;",
-    "startLine": 610
+    "startLine": 620
   },
   {
     "endLine": 627,
     "file": "src/lib/types.ts",
     "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ImportPlannedSell",
-    "signature": "export interface ImportPlannedSell",
-    "startLine": 612
-  },
-  {
-    "endLine": 637,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ImportStakingMonth",
-    "signature": "export interface ImportStakingMonth",
-    "startLine": 629
+    "kind": "TypeAliasDeclaration",
+    "name": "ImportCloseReason",
+    "signature": "export type ImportCloseReason = CloseReason;",
+    "startLine": 627
   },
   {
     "endLine": 644,
     "file": "src/lib/types.ts",
     "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ImportPlannedSell",
+    "signature": "export interface ImportPlannedSell",
+    "startLine": 629
+  },
+  {
+    "endLine": 654,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ImportStakingMonth",
+    "signature": "export interface ImportStakingMonth",
+    "startLine": 646
+  },
+  {
+    "endLine": 661,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "ImportIssueType",
     "signature": "export type ImportIssueType = | 'INSUFFICIENT_HOLDINGS' | 'DUST_SHORTFALL' | 'INVALID_ALLOCATION' | 'MISSING_FMV' | 'MISSING_FX';",
-    "startLine": 639
+    "startLine": 656
   },
   {
-    "endLine": 652,
+    "endLine": 669,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportPlanIssue",
     "signature": "export interface ImportPlanIssue",
-    "startLine": 646
+    "startLine": 663
   },
   {
-    "endLine": 662,
+    "endLine": 679,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportReconciliation",
     "signature": "export interface ImportReconciliation",
-    "startLine": 654
+    "startLine": 671
   },
   {
-    "endLine": 683,
+    "endLine": 700,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportPlan",
     "signature": "export interface ImportPlan",
-    "startLine": 664
+    "startLine": 681
   },
   {
-    "endLine": 689,
+    "endLine": 706,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ImportDetail",
     "signature": "export interface ImportDetail",
-    "startLine": 685
-  },
-  {
-    "endLine": 704,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ImportUploadResult",
-    "signature": "export interface ImportUploadResult",
-    "startLine": 691
-  },
-  {
-    "endLine": 712,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ImportEventResolution",
-    "signature": "export interface ImportEventResolution",
-    "startLine": 706
-  },
-  {
-    "endLine": 717,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "ImportCommitResult",
-    "signature": "export interface ImportCommitResult",
-    "startLine": 714
+    "startLine": 702
   },
   {
     "endLine": 721,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "OpeningPreviewInput",
-    "signature": "export interface OpeningPreviewInput",
-    "startLine": 718
+    "name": "ImportUploadResult",
+    "signature": "export interface ImportUploadResult",
+    "startLine": 708
   },
   {
-    "endLine": 740,
+    "endLine": 729,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ImportEventResolution",
+    "signature": "export interface ImportEventResolution",
+    "startLine": 723
+  },
+  {
+    "endLine": 734,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ImportCommitResult",
+    "signature": "export interface ImportCommitResult",
+    "startLine": 731
+  },
+  {
+    "endLine": 738,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "OpeningPreviewInput",
+    "signature": "export interface OpeningPreviewInput",
+    "startLine": 735
+  },
+  {
+    "endLine": 757,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningStatement",
     "signature": "export interface OpeningStatement",
-    "startLine": 723
+    "startLine": 740
   },
   {
-    "endLine": 745,
+    "endLine": 762,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningStatementPage",
     "signature": "export interface OpeningStatementPage",
-    "startLine": 742
+    "startLine": 759
   },
   {
-    "endLine": 749,
+    "endLine": 766,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "SaveOpeningStatementInput",
     "signature": "export interface SaveOpeningStatementInput extends OpeningPreviewInput",
-    "startLine": 747
+    "startLine": 764
   },
   {
-    "endLine": 754,
+    "endLine": 771,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "SaveOpeningStatementResult",
     "signature": "export interface SaveOpeningStatementResult",
-    "startLine": 751
-  },
-  {
-    "endLine": 765,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "OpeningConfirmationInput",
-    "signature": "export interface OpeningConfirmationInput",
-    "startLine": 756
-  },
-  {
-    "endLine": 776,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "OpeningConfirmationResult",
-    "signature": "export interface OpeningConfirmationResult",
-    "startLine": 767
+    "startLine": 768
   },
   {
     "endLine": 782,
     "file": "src/lib/types.ts",
     "jsdoc": "",
-    "kind": "TypeAliasDeclaration",
-    "name": "DraftCashEvidenceReason",
-    "signature": "export type DraftCashEvidenceReason = | 'UNRECORDED_OPERATION' | 'TIMING_DIFFERENCE' | 'SOURCE_CORRECTION_REQUIRED' | 'OTHER';",
-    "startLine": 778
+    "kind": "InterfaceDeclaration",
+    "name": "OpeningConfirmationInput",
+    "signature": "export interface OpeningConfirmationInput",
+    "startLine": 773
   },
   {
-    "endLine": 796,
+    "endLine": 793,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "DraftCashEvidenceInput",
-    "signature": "export interface DraftCashEvidenceInput",
+    "name": "OpeningConfirmationResult",
+    "signature": "export interface OpeningConfirmationResult",
     "startLine": 784
   },
   {
-    "endLine": 806,
+    "endLine": 799,
     "file": "src/lib/types.ts",
     "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "DraftCashFlowInput",
-    "signature": "export interface DraftCashFlowInput",
-    "startLine": 798
+    "kind": "TypeAliasDeclaration",
+    "name": "DraftCashEvidenceReason",
+    "signature": "export type DraftCashEvidenceReason = | 'UNRECORDED_OPERATION' | 'TIMING_DIFFERENCE' | 'SOURCE_CORRECTION_REQUIRED' | 'OTHER';",
+    "startLine": 795
   },
   {
     "endLine": 813,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "DraftCashFlowResult",
-    "signature": "export interface DraftCashFlowResult",
-    "startLine": 808
+    "name": "DraftCashEvidenceInput",
+    "signature": "export interface DraftCashEvidenceInput",
+    "startLine": 801
   },
   {
-    "endLine": 824,
+    "endLine": 823,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "DraftCashFlowInput",
+    "signature": "export interface DraftCashFlowInput",
+    "startLine": 815
+  },
+  {
+    "endLine": 830,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "DraftCashFlowResult",
+    "signature": "export interface DraftCashFlowResult",
+    "startLine": 825
+  },
+  {
+    "endLine": 841,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashCorrectionInput",
     "signature": "export interface DraftCashCorrectionInput",
-    "startLine": 815
+    "startLine": 832
   },
   {
-    "endLine": 828,
+    "endLine": 845,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashCorrectionResult",
     "signature": "export interface DraftCashCorrectionResult extends DraftCashFlowResult",
-    "startLine": 826
+    "startLine": 843
   },
   {
-    "endLine": 835,
+    "endLine": 852,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftImportedCashCorrectionInput",
     "signature": "export interface DraftImportedCashCorrectionInput",
-    "startLine": 830
+    "startLine": 847
   },
   {
-    "endLine": 839,
+    "endLine": 856,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftImportedExecutionInput",
     "signature": "export interface DraftImportedExecutionInput",
-    "startLine": 837
+    "startLine": 854
   },
   {
-    "endLine": 867,
+    "endLine": 884,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftImportedExecution",
     "signature": "export interface DraftImportedExecution",
-    "startLine": 841
+    "startLine": 858
   },
   {
-    "endLine": 894,
+    "endLine": 911,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashReplay",
     "signature": "export interface DraftCashReplay",
-    "startLine": 869
+    "startLine": 886
   },
   {
-    "endLine": 932,
+    "endLine": 949,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "AccountTradeInput",
     "signature": "export type AccountTradeInput =",
-    "startLine": 896
+    "startLine": 913
   },
   {
-    "endLine": 941,
+    "endLine": 958,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountTradeCapability",
     "signature": "export interface AccountTradeCapability",
-    "startLine": 934
-  },
-  {
-    "endLine": 948,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AccountTradeResult",
-    "signature": "export interface AccountTradeResult",
-    "startLine": 943
-  },
-  {
-    "endLine": 955,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "LiveSaleCorrectionResult",
-    "signature": "export interface LiveSaleCorrectionResult",
-    "startLine": 950
-  },
-  {
-    "endLine": 960,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "LiveExecutionCorrectionResponse",
-    "signature": "export interface LiveExecutionCorrectionResponse",
-    "startLine": 957
+    "startLine": 951
   },
   {
     "endLine": 965,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "AccountTradeResponse",
-    "signature": "export interface AccountTradeResponse",
-    "startLine": 962
+    "name": "AccountTradeResult",
+    "signature": "export interface AccountTradeResult",
+    "startLine": 960
   },
   {
-    "endLine": 975,
+    "endLine": 972,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "LiveSaleCorrectionResult",
+    "signature": "export interface LiveSaleCorrectionResult",
+    "startLine": 967
+  },
+  {
+    "endLine": 977,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "LiveExecutionCorrectionResponse",
+    "signature": "export interface LiveExecutionCorrectionResponse",
+    "startLine": 974
+  },
+  {
+    "endLine": 982,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountTradeResponse",
+    "signature": "export interface AccountTradeResponse",
+    "startLine": 979
+  },
+  {
+    "endLine": 992,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountCapitalFlowInput",
     "signature": "export interface AccountCapitalFlowInput",
-    "startLine": 967
+    "startLine": 984
   },
   {
-    "endLine": 981,
+    "endLine": 998,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountCapitalFlowResult",
     "signature": "export interface AccountCapitalFlowResult",
-    "startLine": 977
+    "startLine": 994
   },
   {
-    "endLine": 993,
+    "endLine": 1010,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountCashTransferInput",
     "signature": "export interface AccountCashTransferInput",
-    "startLine": 983
+    "startLine": 1000
   },
   {
-    "endLine": 1001,
+    "endLine": 1018,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountCashTransferResult",
     "signature": "export interface AccountCashTransferResult",
-    "startLine": 995
+    "startLine": 1012
   },
   {
-    "endLine": 1006,
+    "endLine": 1023,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountCashTransferResponse",
     "signature": "export interface AccountCashTransferResponse",
-    "startLine": 1003
+    "startLine": 1020
   },
   {
-    "endLine": 1012,
+    "endLine": 1029,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "TransferRevisionHead",
     "signature": "export interface TransferRevisionHead",
-    "startLine": 1008
+    "startLine": 1025
   },
   {
-    "endLine": 1020,
+    "endLine": 1037,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "TransferReplacement",
     "signature": "export interface TransferReplacement",
-    "startLine": 1014
-  },
-  {
-    "endLine": 1028,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AccountCashTransferCorrectionInput",
-    "signature": "export interface AccountCashTransferCorrectionInput",
-    "startLine": 1022
-  },
-  {
-    "endLine": 1040,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "LiveCashTransferReview",
-    "signature": "export interface LiveCashTransferReview",
-    "startLine": 1030
+    "startLine": 1031
   },
   {
     "endLine": 1045,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "AccountCashTransferCorrectionResult",
-    "signature": "export interface AccountCashTransferCorrectionResult extends AccountCashTransferResult",
-    "startLine": 1042
+    "name": "AccountCashTransferCorrectionInput",
+    "signature": "export interface AccountCashTransferCorrectionInput",
+    "startLine": 1039
   },
   {
-    "endLine": 1050,
+    "endLine": 1057,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "LiveCashTransferReview",
+    "signature": "export interface LiveCashTransferReview",
+    "startLine": 1047
+  },
+  {
+    "endLine": 1062,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountCashTransferCorrectionResult",
+    "signature": "export interface AccountCashTransferCorrectionResult extends AccountCashTransferResult",
+    "startLine": 1059
+  },
+  {
+    "endLine": 1067,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountCashTransferCorrectionResponse",
     "signature": "export interface AccountCashTransferCorrectionResponse",
-    "startLine": 1047
+    "startLine": 1064
   },
   {
-    "endLine": 1065,
+    "endLine": 1082,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountIncomeReceiptInput",
     "signature": "export interface AccountIncomeReceiptInput",
-    "startLine": 1052
+    "startLine": 1069
   },
   {
-    "endLine": 1071,
+    "endLine": 1088,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountIncomeReceiptResult",
     "signature": "export interface AccountIncomeReceiptResult",
-    "startLine": 1067
+    "startLine": 1084
   },
   {
-    "endLine": 1086,
+    "endLine": 1103,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountReinvestmentInput",
     "signature": "export interface AccountReinvestmentInput",
-    "startLine": 1073
+    "startLine": 1090
   },
   {
-    "endLine": 1094,
+    "endLine": 1111,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountReinvestmentResult",
     "signature": "export interface AccountReinvestmentResult",
-    "startLine": 1088
+    "startLine": 1105
   },
   {
-    "endLine": 1099,
+    "endLine": 1116,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountReinvestmentResponse",
     "signature": "export interface AccountReinvestmentResponse",
-    "startLine": 1096
+    "startLine": 1113
   },
   {
-    "endLine": 1109,
+    "endLine": 1126,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ReinvestmentCorrectionInput",
     "signature": "export interface ReinvestmentCorrectionInput",
-    "startLine": 1101
+    "startLine": 1118
   },
   {
-    "endLine": 1122,
+    "endLine": 1139,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveReinvestmentReview",
     "signature": "export interface LiveReinvestmentReview",
-    "startLine": 1111
+    "startLine": 1128
   },
   {
-    "endLine": 1131,
+    "endLine": 1148,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ReinvestmentCorrectionResult",
     "signature": "export interface ReinvestmentCorrectionResult",
-    "startLine": 1124
+    "startLine": 1141
   },
   {
-    "endLine": 1136,
+    "endLine": 1153,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ReinvestmentCorrectionResponse",
     "signature": "export interface ReinvestmentCorrectionResponse",
-    "startLine": 1133
+    "startLine": 1150
   },
   {
-    "endLine": 1141,
+    "endLine": 1158,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountIncomeReceiptResponse",
     "signature": "export interface AccountIncomeReceiptResponse",
-    "startLine": 1138
+    "startLine": 1155
   },
   {
-    "endLine": 1152,
+    "endLine": 1169,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountIncomeReceiptCorrectionReplacement",
     "signature": "export interface AccountIncomeReceiptCorrectionReplacement",
-    "startLine": 1143
+    "startLine": 1160
   },
   {
-    "endLine": 1161,
+    "endLine": 1178,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountIncomeReceiptCorrectionInput",
     "signature": "export interface AccountIncomeReceiptCorrectionInput",
-    "startLine": 1154
+    "startLine": 1171
   },
   {
-    "endLine": 1168,
+    "endLine": 1185,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountIncomeReceiptCorrectionResult",
     "signature": "export interface AccountIncomeReceiptCorrectionResult",
-    "startLine": 1163
+    "startLine": 1180
   },
   {
-    "endLine": 1173,
+    "endLine": 1190,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountIncomeReceiptCorrectionResponse",
     "signature": "export interface AccountIncomeReceiptCorrectionResponse",
-    "startLine": 1170
+    "startLine": 1187
   },
   {
-    "endLine": 1179,
+    "endLine": 1196,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveCapitalOperationAmount",
     "signature": "export interface LiveCapitalOperationAmount",
-    "startLine": 1175
+    "startLine": 1192
   },
   {
-    "endLine": 1193,
+    "endLine": 1210,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveCapitalOperationRevision",
     "signature": "export interface LiveCapitalOperationRevision",
-    "startLine": 1181
+    "startLine": 1198
   },
   {
-    "endLine": 1204,
+    "endLine": 1221,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveCapitalOperation",
     "signature": "export interface LiveCapitalOperation",
-    "startLine": 1195
+    "startLine": 1212
   },
   {
-    "endLine": 1227,
+    "endLine": 1244,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveCashCommandSummary",
     "signature": "export interface LiveCashCommandSummary",
-    "startLine": 1206
+    "startLine": 1223
   },
   {
-    "endLine": 1237,
+    "endLine": 1254,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountFxConversionInput",
     "signature": "export interface AccountFxConversionInput",
-    "startLine": 1229
+    "startLine": 1246
   },
   {
-    "endLine": 1243,
+    "endLine": 1260,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountFxConversionResult",
     "signature": "export interface AccountFxConversionResult",
-    "startLine": 1239
-  },
-  {
-    "endLine": 1248,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AccountFxConversionResponse",
-    "signature": "export interface AccountFxConversionResponse",
-    "startLine": 1245
-  },
-  {
-    "endLine": 1256,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "FxRevisionReplacement",
-    "signature": "export interface FxRevisionReplacement",
-    "startLine": 1250
+    "startLine": 1256
   },
   {
     "endLine": 1265,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "AccountFxCorrectionInput",
-    "signature": "export interface AccountFxCorrectionInput",
-    "startLine": 1258
+    "name": "AccountFxConversionResponse",
+    "signature": "export interface AccountFxConversionResponse",
+    "startLine": 1262
   },
   {
-    "endLine": 1277,
+    "endLine": 1273,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "FxRevisionReplacement",
+    "signature": "export interface FxRevisionReplacement",
+    "startLine": 1267
+  },
+  {
+    "endLine": 1282,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountFxCorrectionInput",
+    "signature": "export interface AccountFxCorrectionInput",
+    "startLine": 1275
+  },
+  {
+    "endLine": 1294,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveFxConversionReview",
     "signature": "export interface LiveFxConversionReview",
-    "startLine": 1267
-  },
-  {
-    "endLine": 1284,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AccountFxCorrectionResult",
-    "signature": "export interface AccountFxCorrectionResult",
-    "startLine": 1279
-  },
-  {
-    "endLine": 1289,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AccountFxCorrectionResponse",
-    "signature": "export interface AccountFxCorrectionResponse",
-    "startLine": 1286
+    "startLine": 1284
   },
   {
     "endLine": 1301,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "LiveCashReviewEvidence",
-    "signature": "export interface LiveCashReviewEvidence",
-    "startLine": 1291
+    "name": "AccountFxCorrectionResult",
+    "signature": "export interface AccountFxCorrectionResult",
+    "startLine": 1296
   },
   {
-    "endLine": 1315,
+    "endLine": 1306,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountFxCorrectionResponse",
+    "signature": "export interface AccountFxCorrectionResponse",
+    "startLine": 1303
+  },
+  {
+    "endLine": 1318,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "LiveCashReviewEvidence",
+    "signature": "export interface LiveCashReviewEvidence",
+    "startLine": 1308
+  },
+  {
+    "endLine": 1332,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveIncomeReceiptSummary",
     "signature": "export interface LiveIncomeReceiptSummary",
-    "startLine": 1303
+    "startLine": 1320
   },
   {
-    "endLine": 1350,
+    "endLine": 1367,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveCashReviewOperation",
     "signature": "export interface LiveCashReviewOperation",
-    "startLine": 1317
+    "startLine": 1334
   },
   {
-    "endLine": 1404,
+    "endLine": 1421,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "LiveCapitalOperationsPage",
     "signature": "export interface LiveCapitalOperationsPage",
-    "startLine": 1352
-  },
-  {
-    "endLine": 1413,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AccountCapitalCorrectionInput",
-    "signature": "export interface AccountCapitalCorrectionInput",
-    "startLine": 1406
-  },
-  {
-    "endLine": 1420,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "AccountCapitalCorrectionResult",
-    "signature": "export interface AccountCapitalCorrectionResult",
-    "startLine": 1415
+    "startLine": 1369
   },
   {
     "endLine": 1430,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "AccountSplitInput",
-    "signature": "export interface AccountSplitInput",
-    "startLine": 1422
+    "name": "AccountCapitalCorrectionInput",
+    "signature": "export interface AccountCapitalCorrectionInput",
+    "startLine": 1423
   },
   {
-    "endLine": 1439,
+    "endLine": 1437,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountCapitalCorrectionResult",
+    "signature": "export interface AccountCapitalCorrectionResult",
+    "startLine": 1432
+  },
+  {
+    "endLine": 1447,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountSplitInput",
+    "signature": "export interface AccountSplitInput",
+    "startLine": 1439
+  },
+  {
+    "endLine": 1456,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitResult",
     "signature": "export interface AccountSplitResult",
-    "startLine": 1432
+    "startLine": 1449
   },
   {
-    "endLine": 1458,
+    "endLine": 1475,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitHistoryItem",
     "signature": "export interface AccountSplitHistoryItem",
-    "startLine": 1441
+    "startLine": 1458
   },
   {
-    "endLine": 1467,
+    "endLine": 1484,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitHistory",
     "signature": "export interface AccountSplitHistory",
-    "startLine": 1460
+    "startLine": 1477
   },
   {
-    "endLine": 1476,
+    "endLine": 1493,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitReversalInput",
     "signature": "export interface AccountSplitReversalInput",
-    "startLine": 1469
+    "startLine": 1486
   },
   {
-    "endLine": 1483,
+    "endLine": 1500,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountSplitReversalResult",
     "signature": "export interface AccountSplitReversalResult",
-    "startLine": 1478
+    "startLine": 1495
   },
   {
-    "endLine": 1494,
+    "endLine": 1511,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountValuationIssue",
     "signature": "export interface AccountValuationIssue",
-    "startLine": 1485
+    "startLine": 1502
   },
   {
-    "endLine": 1515,
+    "endLine": 1532,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountValuationHolding",
     "signature": "export interface AccountValuationHolding",
-    "startLine": 1496
+    "startLine": 1513
   },
   {
-    "endLine": 1535,
+    "endLine": 1552,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AsxQuoteObservation",
     "signature": "export interface AsxQuoteObservation",
-    "startLine": 1517
+    "startLine": 1534
   },
   {
-    "endLine": 1547,
+    "endLine": 1564,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "KrakenQuoteObservation",
     "signature": "export interface KrakenQuoteObservation",
-    "startLine": 1537
+    "startLine": 1554
   },
   {
-    "endLine": 1560,
+    "endLine": 1577,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ValuationFxObservation",
     "signature": "export interface ValuationFxObservation",
-    "startLine": 1549
+    "startLine": 1566
   },
   {
-    "endLine": 1569,
+    "endLine": 1586,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountValuationCash",
     "signature": "export interface AccountValuationCash",
-    "startLine": 1562
+    "startLine": 1579
   },
   {
-    "endLine": 1585,
+    "endLine": 1602,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "AccountValuation",
     "signature": "export interface AccountValuation",
-    "startLine": 1571
+    "startLine": 1588
   },
   {
-    "endLine": 1596,
+    "endLine": 1613,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceComparison",
     "signature": "export interface DraftCashEvidenceComparison",
-    "startLine": 1587
+    "startLine": 1604
   },
   {
-    "endLine": 1609,
+    "endLine": 1626,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceRecord",
     "signature": "export interface DraftCashEvidenceRecord",
-    "startLine": 1598
+    "startLine": 1615
   },
   {
-    "endLine": 1620,
+    "endLine": 1637,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftSaleCorrectionInput",
     "signature": "export interface DraftSaleCorrectionInput",
-    "startLine": 1611
+    "startLine": 1628
   },
   {
-    "endLine": 1624,
+    "endLine": 1641,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftAcquisitionCorrectionInput",
     "signature": "export interface DraftAcquisitionCorrectionInput extends DraftSaleCorrectionInput",
-    "startLine": 1622
+    "startLine": 1639
   },
   {
-    "endLine": 1635,
+    "endLine": 1652,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftExecutionSnapshot",
     "signature": "export interface DraftExecutionSnapshot",
-    "startLine": 1626
+    "startLine": 1643
   },
   {
-    "endLine": 1645,
+    "endLine": 1662,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftExecutionAudit",
     "signature": "export interface DraftExecutionAudit",
-    "startLine": 1637
+    "startLine": 1654
   },
   {
-    "endLine": 1757,
+    "endLine": 1774,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftOpeningReconciliation",
     "signature": "export interface DraftOpeningReconciliation",
-    "startLine": 1647
+    "startLine": 1664
   },
   {
-    "endLine": 1763,
+    "endLine": 1780,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidencePreview",
     "signature": "export interface DraftCashEvidencePreview",
-    "startLine": 1759
+    "startLine": 1776
   },
   {
-    "endLine": 1770,
+    "endLine": 1787,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceResult",
     "signature": "export interface DraftCashEvidenceResult",
-    "startLine": 1765
+    "startLine": 1782
   },
   {
-    "endLine": 1784,
+    "endLine": 1801,
     "file": "src/lib/types.ts",
     "jsdoc": "Persistence mirror; these records are inactive and never represent spendable cash.",
     "kind": "InterfaceDeclaration",
     "name": "AccountOpeningStatement",
     "signature": "export interface AccountOpeningStatement",
-    "startLine": 1773
+    "startLine": 1790
   },
   {
-    "endLine": 1796,
+    "endLine": 1813,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidence",
     "signature": "export interface DraftCashEvidence",
-    "startLine": 1786
+    "startLine": 1803
   },
   {
-    "endLine": 1803,
+    "endLine": 1820,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceBalance",
     "signature": "export interface DraftCashEvidenceBalance",
-    "startLine": 1798
+    "startLine": 1815
   },
   {
-    "endLine": 1812,
+    "endLine": 1829,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceDecision",
     "signature": "export interface DraftCashEvidenceDecision",
-    "startLine": 1805
+    "startLine": 1822
   },
   {
-    "endLine": 1819,
+    "endLine": 1836,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningCashBalance",
     "signature": "export interface OpeningCashBalance",
-    "startLine": 1814
+    "startLine": 1831
   },
   {
-    "endLine": 1835,
+    "endLine": 1852,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashOperation",
     "signature": "export interface DraftCashOperation",
-    "startLine": 1821
+    "startLine": 1838
   },
   {
-    "endLine": 1844,
+    "endLine": 1861,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashPosting",
     "signature": "export interface DraftCashPosting",
-    "startLine": 1837
+    "startLine": 1854
   },
   {
-    "endLine": 1858,
+    "endLine": 1875,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftManualTrade",
     "signature": "export interface DraftManualTrade",
-    "startLine": 1846
-  },
-  {
-    "endLine": 1871,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "DraftCashRevision",
-    "signature": "export interface DraftCashRevision",
-    "startLine": 1860
-  },
-  {
-    "endLine": 1881,
-    "file": "src/lib/types.ts",
-    "jsdoc": "",
-    "kind": "InterfaceDeclaration",
-    "name": "DraftCashRevisionPosting",
-    "signature": "export interface DraftCashRevisionPosting",
-    "startLine": 1873
+    "startLine": 1863
   },
   {
     "endLine": 1888,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "DraftOperationTradeLink",
-    "signature": "export interface DraftOperationTradeLink",
-    "startLine": 1883
+    "name": "DraftCashRevision",
+    "signature": "export interface DraftCashRevision",
+    "startLine": 1877
   },
   {
-    "endLine": 1897,
+    "endLine": 1898,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "DraftCashRevisionPosting",
+    "signature": "export interface DraftCashRevisionPosting",
+    "startLine": 1890
+  },
+  {
+    "endLine": 1905,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "DraftOperationTradeLink",
+    "signature": "export interface DraftOperationTradeLink",
+    "startLine": 1900
+  },
+  {
+    "endLine": 1914,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningParcelBalance",
     "signature": "export interface OpeningParcelBalance",
-    "startLine": 1890
+    "startLine": 1907
   },
   {
-    "endLine": 1932,
+    "endLine": 1949,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningPreview",
     "signature": "export interface OpeningPreview",
-    "startLine": 1899
+    "startLine": 1916
   }
 ]

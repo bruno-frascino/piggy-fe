@@ -464,272 +464,278 @@
         {
           "col": 18,
           "line": 119,
+          "name": "AccountValuationRevision",
+          "pos": 3141
+        },
+        {
+          "col": 18,
+          "line": 136,
           "name": "AccountSplitAction",
-          "pos": 3130
+          "pos": 3560
         },
         {
           "col": 18,
-          "line": 139,
+          "line": 156,
           "name": "AccountSplitReversal",
-          "pos": 3604
+          "pos": 4034
         },
         {
           "col": 18,
-          "line": 153,
+          "line": 170,
           "name": "AccountSplitParcelEffect",
-          "pos": 3892
+          "pos": 4322
         },
         {
           "col": 18,
-          "line": 161,
+          "line": 178,
           "name": "ApiErrorResponse",
-          "pos": 4046
+          "pos": 4476
         },
         {
           "col": 18,
-          "line": 300,
+          "line": 317,
           "name": "ManualTradeVoidRecord",
-          "pos": 8081
+          "pos": 8511
         },
         {
           "col": 18,
-          "line": 368,
+          "line": 385,
           "name": "StatisticsTimeSeriesPoint",
-          "pos": 9914
+          "pos": 10344
         },
         {
           "col": 18,
-          "line": 380,
+          "line": 397,
           "name": "StatisticsHistogramBucket",
-          "pos": 10141
+          "pos": 10571
         },
         {
           "col": 13,
-          "line": 551,
+          "line": 568,
           "name": "ImportedEventStatus",
-          "pos": 13714
+          "pos": 14144
         },
         {
           "col": 13,
-          "line": 557,
+          "line": 574,
           "name": "ImportQuoteCurrency",
-          "pos": 13822
+          "pos": 14252
         },
         {
           "col": 18,
-          "line": 578,
+          "line": 595,
           "name": "ImportPlannedParcel",
-          "pos": 14291
+          "pos": 14721
         },
         {
           "col": 18,
-          "line": 594,
+          "line": 611,
           "name": "ImportPlannedAllocation",
-          "pos": 14640
+          "pos": 15070
         },
         {
           "col": 18,
-          "line": 603,
+          "line": 620,
           "name": "ImportEligibleParcel",
-          "pos": 14808
+          "pos": 15238
         },
         {
           "col": 13,
-          "line": 610,
+          "line": 627,
           "name": "ImportCloseReason",
-          "pos": 14932
+          "pos": 15362
         },
         {
           "col": 18,
-          "line": 629,
+          "line": 646,
           "name": "ImportStakingMonth",
-          "pos": 15410
+          "pos": 15840
         },
         {
           "col": 13,
-          "line": 639,
+          "line": 656,
           "name": "ImportIssueType",
-          "pos": 15612
+          "pos": 16042
         },
         {
           "col": 18,
-          "line": 654,
+          "line": 671,
           "name": "ImportReconciliation",
-          "pos": 15902
+          "pos": 16332
         },
         {
           "col": 18,
-          "line": 841,
+          "line": 858,
           "name": "DraftImportedExecution",
-          "pos": 20339
+          "pos": 20769
         },
         {
           "col": 18,
-          "line": 869,
+          "line": 886,
           "name": "DraftCashReplay",
-          "pos": 21022
+          "pos": 21452
         },
         {
           "col": 18,
-          "line": 1008,
+          "line": 1025,
           "name": "TransferRevisionHead",
-          "pos": 23999
+          "pos": 24429
         },
         {
           "col": 18,
-          "line": 1138,
+          "line": 1155,
           "name": "AccountIncomeReceiptResponse",
-          "pos": 27244
+          "pos": 27674
         },
         {
           "col": 18,
-          "line": 1143,
+          "line": 1160,
           "name": "AccountIncomeReceiptCorrectionReplacement",
-          "pos": 27351
+          "pos": 27781
         },
         {
           "col": 18,
-          "line": 1170,
+          "line": 1187,
           "name": "AccountIncomeReceiptCorrectionResponse",
-          "pos": 28034
+          "pos": 28464
         },
         {
           "col": 18,
-          "line": 1181,
+          "line": 1198,
           "name": "LiveCapitalOperationRevision",
-          "pos": 28273
+          "pos": 28703
         },
         {
           "col": 18,
-          "line": 1291,
+          "line": 1308,
           "name": "LiveCashReviewEvidence",
-          "pos": 31056
+          "pos": 31486
         },
         {
           "col": 18,
-          "line": 1303,
+          "line": 1320,
           "name": "LiveIncomeReceiptSummary",
-          "pos": 31378
+          "pos": 31808
         },
         {
           "col": 18,
-          "line": 1485,
+          "line": 1502,
           "name": "AccountValuationIssue",
-          "pos": 35814
+          "pos": 36244
         },
         {
           "col": 18,
-          "line": 1496,
+          "line": 1513,
           "name": "AccountValuationHolding",
-          "pos": 36035
+          "pos": 36465
         },
         {
           "col": 18,
-          "line": 1537,
+          "line": 1554,
           "name": "KrakenQuoteObservation",
-          "pos": 37024
+          "pos": 37454
         },
         {
           "col": 18,
-          "line": 1562,
+          "line": 1579,
           "name": "AccountValuationCash",
-          "pos": 37613
+          "pos": 38043
         },
         {
           "col": 18,
-          "line": 1587,
+          "line": 1604,
           "name": "DraftCashEvidenceComparison",
-          "pos": 38345
+          "pos": 38775
         },
         {
           "col": 18,
-          "line": 1598,
+          "line": 1615,
           "name": "DraftCashEvidenceRecord",
-          "pos": 38596
+          "pos": 39026
         },
         {
           "col": 18,
-          "line": 1626,
+          "line": 1643,
           "name": "DraftExecutionSnapshot",
-          "pos": 39295
+          "pos": 39725
         },
         {
           "col": 18,
-          "line": 1637,
+          "line": 1654,
           "name": "DraftExecutionAudit",
-          "pos": 39498
+          "pos": 39928
         },
         {
           "col": 18,
-          "line": 1773,
+          "line": 1790,
           "name": "AccountOpeningStatement",
-          "pos": 43105
+          "pos": 43535
         },
         {
           "col": 18,
-          "line": 1786,
+          "line": 1803,
           "name": "DraftCashEvidence",
-          "pos": 43364
+          "pos": 43794
         },
         {
           "col": 18,
-          "line": 1798,
+          "line": 1815,
           "name": "DraftCashEvidenceBalance",
-          "pos": 43592
+          "pos": 44022
         },
         {
           "col": 18,
-          "line": 1805,
+          "line": 1822,
           "name": "DraftCashEvidenceDecision",
-          "pos": 43713
+          "pos": 44143
         },
         {
           "col": 18,
-          "line": 1814,
+          "line": 1831,
           "name": "OpeningCashBalance",
-          "pos": 43890
+          "pos": 44320
         },
         {
           "col": 18,
-          "line": 1821,
+          "line": 1838,
           "name": "DraftCashOperation",
-          "pos": 44006
+          "pos": 44436
         },
         {
           "col": 18,
-          "line": 1837,
+          "line": 1854,
           "name": "DraftCashPosting",
-          "pos": 44327
+          "pos": 44757
         },
         {
           "col": 18,
-          "line": 1846,
+          "line": 1863,
           "name": "DraftManualTrade",
-          "pos": 44477
+          "pos": 44907
         },
         {
           "col": 18,
-          "line": 1860,
+          "line": 1877,
           "name": "DraftCashRevision",
-          "pos": 44727
-        },
-        {
-          "col": 18,
-          "line": 1873,
-          "name": "DraftCashRevisionPosting",
-          "pos": 44999
-        },
-        {
-          "col": 18,
-          "line": 1883,
-          "name": "DraftOperationTradeLink",
-          "pos": 45173
+          "pos": 45157
         },
         {
           "col": 18,
           "line": 1890,
+          "name": "DraftCashRevisionPosting",
+          "pos": 45429
+        },
+        {
+          "col": 18,
+          "line": 1900,
+          "name": "DraftOperationTradeLink",
+          "pos": 45603
+        },
+        {
+          "col": 18,
+          "line": 1907,
           "name": "OpeningParcelBalance",
-          "pos": 45304
+          "pos": 45734
         }
       ],
       "unlisted": [],

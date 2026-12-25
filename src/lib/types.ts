@@ -115,6 +115,23 @@ export interface TradingAccount {
   isDemo?: boolean;
 }
 
+/** Internal retained valuation revision; not a public valuation response. */
+export interface AccountValuationRevision {
+  id: string;
+  accountId: string;
+  valuationDate: string;
+  version: number;
+  idempotencyKey: string;
+  requestHash: string;
+  inventoryHash: string;
+  openingStatementId: string;
+  sourceFingerprint: string;
+  auditNumber: number;
+  methodologyVersion: string;
+  result: unknown;
+  createdAt: string;
+}
+
 /** Retained split action mirror for internal accounting types. */
 export interface AccountSplitAction {
   id: string;

@@ -14,7 +14,7 @@
     },
     "contract-drift.md": {
       "path": "context/contract-drift.md",
-      "sha256": "5a67564195117a95567a7ad92cc1eab141dba82edd8873ec98ab8f396974cb01"
+      "sha256": "2f5142b81e16ce67f052c2ae33c05973237050ea07093555635642e146959594"
     },
     "data-flow.md": {
       "path": "context/data-flow.md",
@@ -34,13 +34,13 @@
     },
     "symbol-index.json": {
       "path": "context/symbol-index.json",
-      "sha256": "1a2d1a608f626c4989389690cde78b7b69f675bfcb0ad82ba6753e088c9d0206"
+      "sha256": "19ddcd4eb4ca9ae271bc890af68217ddb9513a4d0fe1397ab35052bd78bf5817"
     },
     "unused.json": {
       "path": "context/unused.json",
-      "sha256": "8485c5ea4c974ee10b27ca0ae76b8c1098018e5f43b489ba8019317c617387bc"
+      "sha256": "63f0cb6889e1f2b4c3f202bcd433d0da57059a4b5a4edf75abde02df94273380"
     }
   },
-  "generatedAt": "2026-12-24T05:50:28.491Z",
+  "generatedAt": "2026-12-25T22:43:06.507Z",
   "generatorVersion": 1
 }

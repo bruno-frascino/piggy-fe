@@ -126,6 +126,7 @@ In sync. ✅
 - `StockSearchResult`
 - `QuoteResult`
 - `TradingAccount`
+- `AccountValuationRevision`
 - `AccountSplitAction`
 - `AccountSplitReversal`
 - `AccountSplitParcelEffect`
