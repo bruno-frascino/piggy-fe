@@ -84,6 +84,11 @@ describe('apiClient mock-mode parity', () => {
     },
     // accounts
     {
+      name: 'getAccountValuation',
+      call: () => apiClient.getAccountValuation('a1'),
+      expectRejection: /requires the real API/i,
+    },
+    {
       name: 'postAccountSplit',
       call: () =>
         apiClient.postAccountSplit('a1', {

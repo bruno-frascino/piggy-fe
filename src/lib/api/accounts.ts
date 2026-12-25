@@ -20,6 +20,7 @@ import type {
   DraftOpeningReconciliation,
   OpeningConfirmationInput,
   OpeningConfirmationResult,
+  AccountValuation,
 } from '../types';
 import { isRecord, mapToTradingAccount, unwrapArray } from './mappers';
 
@@ -262,6 +263,16 @@ export function createAccountsApi(client: AxiosInstance) {
         success: boolean;
         data: OpeningPreview;
       }>(`/accounts/${encodeURIComponent(accountId)}/opening-preview`, input);
+      return response.data.data;
+    },
+
+    async getAccountValuation(accountId: string): Promise<AccountValuation> {
+      if (USE_MOCK_API)
+        throw new Error('Sourced account valuation requires the real API.');
+      const response = await client.get<{
+        success: boolean;
+        data: AccountValuation;
+      }>(`/accounts/${encodeURIComponent(accountId)}/valuation`);
       return response.data.data;
     },
 

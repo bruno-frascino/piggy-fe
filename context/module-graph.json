@@ -211,6 +211,7 @@
         "src/components/AccountActionDialog.tsx",
         "src/components/AccountsBar.tsx",
         "src/components/AccountSplitDialog.tsx",
+        "src/components/AccountValuationDialog.tsx",
         "src/components/AddHoldingsDialog.tsx",
         "src/components/ClosePositionDialog.tsx",
         "src/components/ImportUploadDialog.tsx",
@@ -364,6 +365,7 @@
         "src/components/TopNav.tsx",
         "src/components/DashboardView.tsx",
         "src/components/AccountSplitDialog.tsx",
+        "src/components/AccountValuationDialog.tsx",
         "src/components/HoldingsTable.tsx",
         "src/components/AddHoldingsDialog.tsx",
         "src/components/CryptoCoinPicker.tsx",
@@ -1079,6 +1081,7 @@
         "src/app/providers.tsx",
         "src/components/TopNav.tsx",
         "src/components/DashboardView.tsx",
+        "src/components/AccountValuationDialog.tsx",
         "src/components/HoldingsTable.tsx",
         "src/components/ClosePositionDialog.tsx",
         "src/components/PositionDetailsDialog.tsx",
@@ -1098,6 +1101,7 @@
         "src/components/ReportsView.tsx",
         "src/components/ReportDetailDialog.tsx",
         "src/components/StatisticsView.tsx",
+        "src/components/AccountValuationDialog.test.tsx",
         "src/components/DraftCashReconciliationPanel.test.tsx",
         "src/components/OpeningPreviewDialog.test.tsx",
         "src/components/TopNav.test.tsx",
@@ -1113,6 +1117,7 @@
         "src/lib/privacy-context.tsx",
         "src/app/history/page.test.tsx",
         "src/app/history/page.tsx",
+        "src/components/AccountValuationDialog.tsx",
         "src/components/HoldingsTable.tsx",
         "src/components/PositionDetailsDialog.tsx",
         "src/components/StatisticsView.tsx",
@@ -1376,6 +1381,7 @@
         "src/components/ImportsList.tsx",
         "src/components/DashboardView.tsx",
         "src/components/AccountSplitDialog.tsx",
+        "src/components/AccountValuationDialog.tsx",
         "src/components/ClosePositionDialog.tsx",
         "src/components/PositionDetailsDialog.tsx",
         "src/components/LiveCapitalFlowDialog.tsx",
@@ -2037,6 +2043,7 @@
         "src/components/DashboardView.tsx",
         "src/components/QueryFeedback.tsx",
         "src/components/AccountSplitDialog.tsx",
+        "src/components/AccountValuationDialog.tsx",
         "src/components/HoldingsTable.tsx",
         "src/components/LiveCapitalFlowDialog.tsx",
         "src/components/LiveCapitalOperationsPanel.tsx",
@@ -3201,6 +3208,23 @@
           "exoticallyRequired": false,
           "followable": true,
           "matchesDoNotFollow": false,
+          "module": "@/components/AccountValuationDialog",
+          "moduleSystem": "es6",
+          "resolved": "src/components/AccountValuationDialog.tsx",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "undetermined",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
           "module": "@/components/EmptyAccountsState",
           "moduleSystem": "es6",
           "resolved": "src/components/EmptyAccountsState.tsx",
@@ -3535,6 +3559,7 @@
       ],
       "dependents": [
         "src/components/DashboardView.tsx",
+        "src/components/AccountValuationDialog.tsx",
         "src/components/HoldingsTable.tsx",
         "src/components/QueryFeedback.test.tsx"
       ],
@@ -3701,6 +3726,136 @@
       ],
       "orphan": false,
       "source": "src/components/AccountSplitDialog.tsx",
+      "valid": true
+    },
+    {
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "./AppDialog",
+          "moduleSystem": "es6",
+          "resolved": "src/components/AppDialog.tsx",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "./QueryFeedback",
+          "moduleSystem": "es6",
+          "resolved": "src/components/QueryFeedback.tsx",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "undetermined",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "@/hooks/api",
+          "moduleSystem": "es6",
+          "resolved": "src/hooks/api.ts",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "undetermined",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "@/hooks/useNetworkStatus",
+          "moduleSystem": "es6",
+          "resolved": "src/hooks/useNetworkStatus.ts",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "undetermined",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "@/lib/date",
+          "moduleSystem": "es6",
+          "resolved": "src/lib/date.ts",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "undetermined",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "@/lib/format",
+          "moduleSystem": "es6",
+          "resolved": "src/lib/format.ts",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "undetermined",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "@/lib/privacy-context",
+          "moduleSystem": "es6",
+          "resolved": "src/lib/privacy-context.tsx",
+          "valid": true
+        }
+      ],
+      "dependents": [
+        "src/components/DashboardView.tsx",
+        "src/components/AccountValuationDialog.test.tsx"
+      ],
+      "orphan": false,
+      "source": "src/components/AccountValuationDialog.tsx",
       "valid": true
     },
     {
@@ -7133,6 +7288,48 @@
           "exoticallyRequired": false,
           "followable": true,
           "matchesDoNotFollow": false,
+          "module": "./AccountValuationDialog",
+          "moduleSystem": "es6",
+          "resolved": "src/components/AccountValuationDialog.tsx",
+          "valid": true
+        },
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "undetermined",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
+          "module": "@/lib/privacy-context",
+          "moduleSystem": "es6",
+          "resolved": "src/lib/privacy-context.tsx",
+          "valid": true
+        }
+      ],
+      "dependents": [],
+      "orphan": false,
+      "source": "src/components/AccountValuationDialog.test.tsx",
+      "valid": true
+    },
+    {
+      "dependencies": [
+        {
+          "circular": false,
+          "coreModule": false,
+          "couldNotResolve": false,
+          "dependencyTypes": [
+            "local",
+            "import"
+          ],
+          "dynamic": false,
+          "exoticallyRequired": false,
+          "followable": true,
+          "matchesDoNotFollow": false,
           "module": "./AccountsBar",
           "moduleSystem": "es6",
           "resolved": "src/components/AccountsBar.tsx",
@@ -9258,8 +9455,8 @@
         }
       ]
     },
-    "totalCruised": 191,
-    "totalDependenciesCruised": 420,
+    "totalCruised": 193,
+    "totalDependenciesCruised": 430,
     "violations": [],
     "warn": 0
   }

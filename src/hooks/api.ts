@@ -60,6 +60,15 @@ export const useExchanges = (assetClass: 'crypto' | 'equity', enabled = true) =>
     staleTime: 10 * 60 * 1000,
   });
 
+export const useAccountValuation = (accountId: string, enabled = true) =>
+  useQuery({
+    queryKey: ['account-valuation', accountId],
+    queryFn: () => apiClient.getAccountValuation(accountId),
+    enabled: Boolean(accountId) && enabled,
+    retry: false,
+    staleTime: 30 * 1000,
+  });
+
 export const useKrakenAssetSearch = (
   q: string,
   quote: CryptoQuote,

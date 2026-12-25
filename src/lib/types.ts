@@ -1482,6 +1482,108 @@ export interface AccountSplitReversalResult {
   sourceFingerprint: string;
 }
 
+export interface AccountValuationIssue {
+  code:
+    | 'CASH_NOT_FUNDED'
+    | 'QUOTE_UNAVAILABLE'
+    | 'FX_UNAVAILABLE'
+    | 'FX_STALE'
+    | 'FX_CALENDAR_UNAVAILABLE';
+  sourceId: string | null;
+  message: string;
+}
+
+export interface AccountValuationHolding {
+  assetId: string;
+  symbol: string;
+  quantity: string;
+  positionCount: number;
+  localCurrency: string;
+  unitPriceLocal: string | null;
+  unitPriceSource:
+    | 'FMP'
+    | 'YAHOO'
+    | 'KRAKEN'
+    | 'YAHOO_FALLBACK'
+    | 'CRYPTO_PROVIDERS'
+    | null;
+  quoteObservation: AsxQuoteObservation | KrakenQuoteObservation | null;
+  fxRateToAud: string | null;
+  fxSource: 'IDENTITY' | 'RBA' | 'FMP_FALLBACK' | 'YAHOO_FALLBACK' | null;
+  fxObservation: ValuationFxObservation | null;
+  valueAud: string | null;
+}
+
+export interface AsxQuoteObservation {
+  symbol: string;
+  currency: 'AUD';
+  exchange: 'ASX';
+  source: 'YAHOO';
+  sourceUrl: string;
+  price: string;
+  observedAt: string;
+  retrievedAt: string;
+  sessionDate: string;
+  providerMarketState: string;
+  freshness:
+    | 'CURRENT'
+    | 'STALE'
+    | 'SESSION_CLOSE_UNVERIFIED'
+    | 'MARKET_TRANSITION'
+    | 'CALENDAR_UNAVAILABLE';
+  calendarVersion: 'asx-cash-2026-2027-v1';
+}
+
+export interface KrakenQuoteObservation {
+  symbol: string;
+  currency: 'AUD' | 'USD';
+  exchange: 'KRAKEN';
+  source: 'KRAKEN';
+  sourceUrl: string;
+  price: string;
+  observedAt: string;
+  retrievedAt: string;
+  freshness: 'CURRENT' | 'STALE';
+}
+
+export interface ValuationFxObservation {
+  currency: string;
+  source: 'RBA';
+  sourceUrl: string;
+  observationDate: string;
+  retrievedAt: string;
+  foreignUnitsPerAud: string;
+  rateToAud: string;
+  ageBusinessDays: number | null;
+  freshness: 'CURRENT' | 'STALE' | 'CALENDAR_UNAVAILABLE';
+  calendarVersion: 'rba-nsw-2026-2027-v1';
+}
+
+export interface AccountValuationCash {
+  currency: string;
+  endingAmount: string;
+  fxRateToAud: string | null;
+  fxSource: 'IDENTITY' | 'RBA' | 'FMP_FALLBACK' | 'YAHOO_FALLBACK' | null;
+  valueAud: string | null;
+  fxObservation: ValuationFxObservation | null;
+}
+
+export interface AccountValuation {
+  accountId: string;
+  reportingCurrency: 'AUD';
+  valuationDate: string;
+  checkedAt: string;
+  methodologyVersion: 'aud-live-account-valuation-v1';
+  completeness: 'COMPLETE' | 'INCOMPLETE';
+  holdings: AccountValuationHolding[];
+  cash: AccountValuationCash[];
+  totalHoldingsAud: string | null;
+  totalCashAud: string | null;
+  totalValueAud: string | null;
+  issues: AccountValuationIssue[];
+  sourceFingerprint: string;
+}
+
 export interface DraftCashEvidenceComparison {
   matchesReplay: boolean;
   variances: {

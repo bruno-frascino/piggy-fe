@@ -289,6 +289,9 @@ describe('DashboardView accounts', () => {
     expect(
       screen.queryByRole('button', { name: 'Stock splits' })
     ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('button', { name: 'Live AUD valuation' })
+    ).not.toBeInTheDocument();
   });
 
   it('opens the separate live cash form without presenting it as activation', async () => {

@@ -5,107 +5,108 @@
 | Hook | Kind | apiClient method(s) | Query key(s) | Invalidates | Location |
 | ---- | ---- | -------------------- | ------------- | ----------- | -------- |
 | `useExchanges` | query | getExchanges | ['exchanges', assetClass] | — | [src/hooks/api.ts:55](../src/hooks/api.ts#L55) |
-| `useKrakenAssetSearch` | query | searchKrakenAssets | ['kraken-assets', quote, q.trim()] | — | [src/hooks/api.ts:63](../src/hooks/api.ts#L63) |
-| `useDraftOpeningReconciliation` | query | getDraftOpeningReconciliation | ['opening-reconciliation', accountId, statementId] | — | [src/hooks/api.ts:91](../src/hooks/api.ts#L91) |
-| `usePreviewDraftCashEvidence` | mutation | previewDraftCashEvidence | — | — | [src/hooks/api.ts:106](../src/hooks/api.ts#L106) |
-| `useRecordDraftCashEvidence` | mutation | recordDraftCashEvidence | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:129](../src/hooks/api.ts#L129) |
-| `useSaveDraftReconciliationCashOperation` | mutation | saveDraftReconciliationCashOperation | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:157](../src/hooks/api.ts#L157) |
-| `useCorrectDraftReconciliationCashOperation` | mutation | correctDraftReconciliationCashOperation | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:189](../src/hooks/api.ts#L189) |
-| `useCorrectDraftImportedExecutionCash` | mutation | correctDraftImportedExecutionCash | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:230](../src/hooks/api.ts#L230) |
-| `useStageDraftImportedExecutionCash` | mutation | stageDraftImportedExecutionCash | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:271](../src/hooks/api.ts#L271) |
-| `useStageDraftManualExecutionCash` | mutation | stageDraftManualExecutionCash | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:306](../src/hooks/api.ts#L306) |
-| `useCorrectDraftRecordedSale` | mutation | correctDraftRecordedSale | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:347](../src/hooks/api.ts#L347) |
-| `useCorrectLiveManualSale` | query | correctLiveManualSale | — | — | [src/hooks/api.ts:397](../src/hooks/api.ts#L397) |
-| `useVoidLiveManualTrade` | query | voidLiveManualTrade | — | — | [src/hooks/api.ts:408](../src/hooks/api.ts#L408) |
-| `useLiveManualTradeVoids` | query | getLiveManualTradeVoids | ['manual-trade-voids', accountId, offset] | — | [src/hooks/api.ts:418](../src/hooks/api.ts#L418) |
-| `useCorrectLiveManualAcquisition` | query | correctLiveManualAcquisition | — | — | [src/hooks/api.ts:426](../src/hooks/api.ts#L426) |
-| `useCorrectLiveImportedExecution` | query | correctLiveImportedExecution | — | — | [src/hooks/api.ts:440](../src/hooks/api.ts#L440) |
-| `useCorrectDraftRecordedAcquisition` | mutation | correctDraftRecordedAcquisition | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:513](../src/hooks/api.ts#L513) |
-| `useOpeningStatements` | query | getOpeningStatements | ['opening-statements', accountId, beforeVersion ?? 'latest'] | — | [src/hooks/api.ts:563](../src/hooks/api.ts#L563) |
-| `useSaveOpeningStatement` | mutation | saveOpeningStatement | ['opening-statements', accountId] | ['opening-statements', accountId] | [src/hooks/api.ts:575](../src/hooks/api.ts#L575) |
-| `useConfirmOpeningStatement` | mutation | confirmOpeningStatement | ['opening-statements', accountId], ['opening-reconciliation', accountId, statementId], ['account-trade-capability', accountId], ['live-cash', accountId] | ['opening-statements', accountId], ['opening-reconciliation', accountId, statementId], ['account-trade-capability', accountId], ['live-cash', accountId] | [src/hooks/api.ts:601](../src/hooks/api.ts#L601) |
-| `useOpeningPreview` | mutation | previewAccountOpening | — | — | [src/hooks/api.ts:645](../src/hooks/api.ts#L645) |
-| `useTradingAccounts` | query | getTradingAccounts | ['trading-accounts', includeClosed ? 'all' : 'active'] | — | [src/hooks/api.ts:665](../src/hooks/api.ts#L665) |
-| `useCreateAccount` | mutation | createAccount | ['trading-accounts'] | ['trading-accounts'] | [src/hooks/api.ts:674](../src/hooks/api.ts#L674) |
-| `useDeleteAccount` | mutation | deleteAccount | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'], ['closed-positions'], ['realized-pnl'], ['opening-statements', accountId] | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'], ['closed-positions'], ['realized-pnl'] | [src/hooks/api.ts:686](../src/hooks/api.ts#L686) |
-| `useCloseAccount` | mutation | closeAccount | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'] | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'] | [src/hooks/api.ts:705](../src/hooks/api.ts#L705) |
-| `useReopenAccount` | mutation | reopenAccount | ['trading-accounts'] | ['trading-accounts'] | [src/hooks/api.ts:719](../src/hooks/api.ts#L719) |
-| `useUpdateAccount` | mutation | updateAccount | ['trading-accounts'] | ['trading-accounts'] | [src/hooks/api.ts:730](../src/hooks/api.ts#L730) |
-| `useLogin` | mutation | login | — | — | [src/hooks/api.ts:743](../src/hooks/api.ts#L743) |
-| `useSignup` | mutation | signup | — | — | [src/hooks/api.ts:761](../src/hooks/api.ts#L761) |
-| `useForgotPassword` | mutation | forgotPassword | — | — | [src/hooks/api.ts:787](../src/hooks/api.ts#L787) |
-| `useResetPassword` | mutation | resetPassword | — | — | [src/hooks/api.ts:795](../src/hooks/api.ts#L795) |
-| `useLogout` | mutation | logout | — | — | [src/hooks/api.ts:806](../src/hooks/api.ts#L806) |
-| `useDeleteCurrentUser` | mutation | deleteCurrentUser | — | — | [src/hooks/api.ts:812](../src/hooks/api.ts#L812) |
-| `useRestoreAccount` | mutation | restoreAccount | — | — | [src/hooks/api.ts:819](../src/hooks/api.ts#L819) |
-| `useCurrentUser` | query | getCurrentUser | ['current-user'] | — | [src/hooks/api.ts:826](../src/hooks/api.ts#L826) |
-| `useUpdateCurrentUser` | mutation | updateCurrentUser | ['current-user'] | ['current-user'] | [src/hooks/api.ts:833](../src/hooks/api.ts#L833) |
-| `useUserPortfolio` | query | getUserPortfolio | ['user-portfolio', accountId ?? 'all'] | — | [src/hooks/api.ts:844](../src/hooks/api.ts#L844) |
-| `usePortfolioHistory` | query | getPortfolioHistory | ['portfolio-history', accountId ?? 'none', exchangeCode ?? 'none',] | — | [src/hooks/api.ts:852](../src/hooks/api.ts#L852) |
-| `useRealizedPnL` | query | getRealizedPnL | ['realized-pnl', accountId ?? 'none', exchangeCode ?? 'none'] | — | [src/hooks/api.ts:867](../src/hooks/api.ts#L867) |
-| `useCreatePortfolioSnapshot` | mutation | createPortfolioSnapshot | ['portfolio-history'] | ['portfolio-history'] | [src/hooks/api.ts:875](../src/hooks/api.ts#L875) |
-| `useHoldings` | query | getHoldings | ['holdings', exchangeName ?? 'all', accountId ?? 'all'] | — | [src/hooks/api.ts:892](../src/hooks/api.ts#L892) |
-| `useIncomeEligibleAssets` | query | getIncomeEligibleAssets | ['income-eligible-assets', accountId] | — | [src/hooks/api.ts:900](../src/hooks/api.ts#L900) |
-| `useClosedPositions` | query | getClosedPositions | ['closed-positions', params.accountId ?? 'all-accounts', params.dateFrom ?? 'all', params.dateTo ?? 'all', params.limit ?? 'default', params.offset ?? 0,] | — | [src/hooks/api.ts:909](../src/hooks/api.ts#L909) |
-| `useCreatePosition` | mutation | createPosition | — | — | [src/hooks/api.ts:923](../src/hooks/api.ts#L923) |
-| `usePostAccountTrade` | mutation | postAccountTrade | ['account-trade-capability', accountId] | ['account-trade-capability', accountId] | [src/hooks/api.ts:933](../src/hooks/api.ts#L933) |
-| `useAccountTradeCapability` | query | getAccountTradeCapability | ['account-trade-capability', accountId, effectiveDate] | — | [src/hooks/api.ts:962](../src/hooks/api.ts#L962) |
-| `useLiveCashTransferReview` | query | getLiveCashTransferReview | ['cash-transfer-review', accountId, operationId] | — | [src/hooks/api.ts:994](../src/hooks/api.ts#L994) |
-| `useCorrectLiveCashTransfer` | mutation | correctLiveCashTransfer | ['live-cash', id], ['live-capital-operations', id], ['cash-transfer-review', id], ['account-trade-capability', id] | ['live-cash', id], ['live-capital-operations', id], ['cash-transfer-review', id], ['account-trade-capability', id] | [src/hooks/api.ts:1006](../src/hooks/api.ts#L1006) |
-| `usePostAccountCashTransfer` | mutation | postAccountCashTransfer | ['live-cash', id], ['live-capital-operations', id], ['account-trade-capability', id] | ['live-cash', id], ['live-capital-operations', id], ['account-trade-capability', id] | [src/hooks/api.ts:1048](../src/hooks/api.ts#L1048) |
-| `useLiveFxConversionReview` | query | getLiveFxConversionReview | ['fx-conversion-review', accountId, operationId] | — | [src/hooks/api.ts:1082](../src/hooks/api.ts#L1082) |
-| `useCorrectLiveFxConversion` | mutation | correctLiveFxConversion | ['live-cash', accountId], ['live-capital-operations', accountId], ['fx-conversion-review', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId], ['fx-conversion-review', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | [src/hooks/api.ts:1094](../src/hooks/api.ts#L1094) |
-| `usePostAccountFxConversion` | mutation | postAccountFxConversion | ['fx-conversion-review', accountId], ['live-cash', accountId], ['live-capital-operations', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | ['fx-conversion-review', accountId], ['live-cash', accountId], ['live-capital-operations', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | [src/hooks/api.ts:1134](../src/hooks/api.ts#L1134) |
-| `usePostAccountCapitalFlow` | mutation | postAccountCapitalFlow | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1172](../src/hooks/api.ts#L1172) |
-| `usePostAccountIncomeReceipt` | mutation | postAccountIncomeReceipt | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1203](../src/hooks/api.ts#L1203) |
-| `usePostAccountReinvestment` | mutation | postAccountReinvestment | [key, accountId] | [key, accountId] | [src/hooks/api.ts:1234](../src/hooks/api.ts#L1234) |
-| `useLiveReinvestmentReview` | query | getLiveReinvestmentReview | ['reinvestment-review', accountId, operationId] | — | [src/hooks/api.ts:1270](../src/hooks/api.ts#L1270) |
-| `useCorrectLiveReinvestment` | mutation | correctLiveReinvestment | [key, accountId] | [key, accountId] | [src/hooks/api.ts:1283](../src/hooks/api.ts#L1283) |
-| `useCorrectLiveIncomeReceipt` | mutation | correctLiveIncomeReceipt | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1322](../src/hooks/api.ts#L1322) |
-| `useLiveCapitalOperations` | query | getLiveCapitalOperations | ['live-capital-operations', accountId, offset] | — | [src/hooks/api.ts:1355](../src/hooks/api.ts#L1355) |
-| `useCorrectLiveCapitalOperation` | mutation | correctLiveCapitalOperation | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1368](../src/hooks/api.ts#L1368) |
-| `useUpdatePosition` | mutation | updatePosition | — | — | [src/hooks/api.ts:1405](../src/hooks/api.ts#L1405) |
-| `useClosePosition` | mutation | closePosition | — | — | [src/hooks/api.ts:1420](../src/hooks/api.ts#L1420) |
-| `useDeletePosition` | mutation | deletePosition | — | — | [src/hooks/api.ts:1454](../src/hooks/api.ts#L1454) |
-| `useUpdateCloseEvent` | mutation | updateCloseEvent | — | — | [src/hooks/api.ts:1463](../src/hooks/api.ts#L1463) |
-| `useCheckStopLoss` | mutation | checkStopLoss | — | — | [src/hooks/api.ts:1478](../src/hooks/api.ts#L1478) |
-| `useReviewSplitStopLoss` | mutation | reviewSplitAffectedStopLoss | — | — | [src/hooks/api.ts:1496](../src/hooks/api.ts#L1496) |
-| `useAccountSplitHistory` | query | getAccountSplitHistory | ['account-splits', accountId] | — | [src/hooks/api.ts:1523](../src/hooks/api.ts#L1523) |
-| `usePostAccountSplit` | mutation | postAccountSplit | ['account-splits', accountId] | ['account-splits', accountId] | [src/hooks/api.ts:1532](../src/hooks/api.ts#L1532) |
-| `useReverseAccountSplit` | mutation | reverseAccountSplit | ['account-splits', accountId] | ['account-splits', accountId] | [src/hooks/api.ts:1559](../src/hooks/api.ts#L1559) |
-| `useRecalculateDrawdown` | mutation | recalculateDrawdown | — | — | [src/hooks/api.ts:1588](../src/hooks/api.ts#L1588) |
-| `useQuotes` | query | getQuotes | ['quotes', key] | — | [src/hooks/api.ts:1603](../src/hooks/api.ts#L1603) |
-| `useStockSearch` | query | searchStocks | ['stock-search', query, limit] | — | [src/hooks/api.ts:1615](../src/hooks/api.ts#L1615) |
-| `useTaxReports` | query | getTaxReports | ['tax-reports', { includeSuperseded }] | — | [src/hooks/api.ts:1626](../src/hooks/api.ts#L1626) |
-| `useTaxReportDetail` | query | getTaxReportDetail | ['tax-reports', id ?? 'none'] | — | [src/hooks/api.ts:1633](../src/hooks/api.ts#L1633) |
-| `useTaxReportPositionUsage` | query | getTaxReportPositionUsage | ['tax-reports', 'position-usage'] | — | [src/hooks/api.ts:1641](../src/hooks/api.ts#L1641) |
-| `useGenerateTaxReport` | mutation | generateTaxReport | ['tax-reports'] | ['tax-reports'] | [src/hooks/api.ts:1648](../src/hooks/api.ts#L1648) |
-| `useDeleteTaxReport` | mutation | deleteTaxReport | ['tax-reports'] | ['tax-reports'] | [src/hooks/api.ts:1662](../src/hooks/api.ts#L1662) |
-| `useDownloadTaxReportPdf` | mutation | downloadTaxReportPdf | — | — | [src/hooks/api.ts:1673](../src/hooks/api.ts#L1673) |
-| `useStatisticsSummary` | query | getStatisticsSummary | ['statistics-summary', filters] | — | [src/hooks/api.ts:1680](../src/hooks/api.ts#L1680) |
-| `useStatisticsTimeSeries` | query | getStatisticsTimeSeries | ['statistics-timeseries', params.metric, params.granularity ?? 'month', params.filters ?? {},] | — | [src/hooks/api.ts:1692](../src/hooks/api.ts#L1692) |
-| `useStatisticsDistributions` | query | getStatisticsDistributions | ['statistics-distributions', filters] | — | [src/hooks/api.ts:1711](../src/hooks/api.ts#L1711) |
-| `useStatisticsRisk` | query | getStatisticsRisk | ['statistics-risk', filters] | — | [src/hooks/api.ts:1723](../src/hooks/api.ts#L1723) |
-| `useStatisticsBreakdowns` | query | getStatisticsBreakdowns | ['statistics-breakdowns', params.by, params.metric, params.filters ?? {},] | — | [src/hooks/api.ts:1735](../src/hooks/api.ts#L1735) |
-| `useStatisticsClosedTrades` | query | getStatisticsClosedTrades | ['statistics-closed-trades', params.filters ?? {}, params.limit ?? 50, params.offset ?? 0, params.sortBy ?? 'closeDate', params.sortDir ?? 'desc',] | — | [src/hooks/api.ts:1754](../src/hooks/api.ts#L1754) |
-| `useScreener` | query | runScreener | ['screener', filters] | — | [src/hooks/api.ts:1778](../src/hooks/api.ts#L1778) |
-| `useUpcomingDividends` | query | getUpcomingDividends | ['upcoming-dividends', key] | — | [src/hooks/api.ts:1788](../src/hooks/api.ts#L1788) |
-| `useSavedScreens` | query | getSavedScreens | ['saved-screens'] | — | [src/hooks/api.ts:1798](../src/hooks/api.ts#L1798) |
-| `useCreateSavedScreen` | mutation | createSavedScreen | ['saved-screens'] | ['saved-screens'] | [src/hooks/api.ts:1806](../src/hooks/api.ts#L1806) |
-| `useDeleteSavedScreen` | mutation | deleteSavedScreen | ['saved-screens'] | ['saved-screens'] | [src/hooks/api.ts:1822](../src/hooks/api.ts#L1822) |
-| `useWatchlists` | query | getWatchlists | ['watchlists'] | — | [src/hooks/api.ts:1833](../src/hooks/api.ts#L1833) |
-| `useWatchlistDetail` | query | getWatchlist | ['watchlist', id] | — | [src/hooks/api.ts:1841](../src/hooks/api.ts#L1841) |
-| `useCreateWatchlist` | mutation | createWatchlist | ['watchlists'] | ['watchlists'] | [src/hooks/api.ts:1850](../src/hooks/api.ts#L1850) |
-| `useRenameWatchlist` | mutation | renameWatchlist | ['watchlists'], ['watchlist', variables.id] | ['watchlists'], ['watchlist', variables.id] | [src/hooks/api.ts:1860](../src/hooks/api.ts#L1860) |
-| `useDeleteWatchlist` | mutation | deleteWatchlist | ['watchlists'] | ['watchlists'] | [src/hooks/api.ts:1872](../src/hooks/api.ts#L1872) |
-| `useAddWatchlistItem` | mutation | addWatchlistItem | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | [src/hooks/api.ts:1882](../src/hooks/api.ts#L1882) |
-| `useRemoveWatchlistItem` | mutation | removeWatchlistItem | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | [src/hooks/api.ts:1902](../src/hooks/api.ts#L1902) |
-| `useImports` | query | getImports | ['imports'] | — | [src/hooks/api.ts:1930](../src/hooks/api.ts#L1930) |
-| `useImport` | query | getImport | ['import', id] | — | [src/hooks/api.ts:1937](../src/hooks/api.ts#L1937) |
-| `useCreateImport` | mutation | createImport | ['imports'] | ['imports'] | [src/hooks/api.ts:1945](../src/hooks/api.ts#L1945) |
-| `useResolveImportEvent` | mutation | resolveImportEvent | — | — | [src/hooks/api.ts:1959](../src/hooks/api.ts#L1959) |
-| `useCommitImport` | mutation | commitImport | — | — | [src/hooks/api.ts:1976](../src/hooks/api.ts#L1976) |
-| `useDiscardImport` | mutation | discardImport | ['imports'], ['import', importId] | ['imports'] | [src/hooks/api.ts:1997](../src/hooks/api.ts#L1997) |
+| `useAccountValuation` | query | getAccountValuation | ['account-valuation', accountId] | — | [src/hooks/api.ts:63](../src/hooks/api.ts#L63) |
+| `useKrakenAssetSearch` | query | searchKrakenAssets | ['kraken-assets', quote, q.trim()] | — | [src/hooks/api.ts:72](../src/hooks/api.ts#L72) |
+| `useDraftOpeningReconciliation` | query | getDraftOpeningReconciliation | ['opening-reconciliation', accountId, statementId] | — | [src/hooks/api.ts:100](../src/hooks/api.ts#L100) |
+| `usePreviewDraftCashEvidence` | mutation | previewDraftCashEvidence | — | — | [src/hooks/api.ts:115](../src/hooks/api.ts#L115) |
+| `useRecordDraftCashEvidence` | mutation | recordDraftCashEvidence | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:138](../src/hooks/api.ts#L138) |
+| `useSaveDraftReconciliationCashOperation` | mutation | saveDraftReconciliationCashOperation | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:166](../src/hooks/api.ts#L166) |
+| `useCorrectDraftReconciliationCashOperation` | mutation | correctDraftReconciliationCashOperation | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:198](../src/hooks/api.ts#L198) |
+| `useCorrectDraftImportedExecutionCash` | mutation | correctDraftImportedExecutionCash | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:239](../src/hooks/api.ts#L239) |
+| `useStageDraftImportedExecutionCash` | mutation | stageDraftImportedExecutionCash | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:280](../src/hooks/api.ts#L280) |
+| `useStageDraftManualExecutionCash` | mutation | stageDraftManualExecutionCash | ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:315](../src/hooks/api.ts#L315) |
+| `useCorrectDraftRecordedSale` | mutation | correctDraftRecordedSale | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:356](../src/hooks/api.ts#L356) |
+| `useCorrectLiveManualSale` | query | correctLiveManualSale | — | — | [src/hooks/api.ts:406](../src/hooks/api.ts#L406) |
+| `useVoidLiveManualTrade` | query | voidLiveManualTrade | — | — | [src/hooks/api.ts:417](../src/hooks/api.ts#L417) |
+| `useLiveManualTradeVoids` | query | getLiveManualTradeVoids | ['manual-trade-voids', accountId, offset] | — | [src/hooks/api.ts:427](../src/hooks/api.ts#L427) |
+| `useCorrectLiveManualAcquisition` | query | correctLiveManualAcquisition | — | — | [src/hooks/api.ts:435](../src/hooks/api.ts#L435) |
+| `useCorrectLiveImportedExecution` | query | correctLiveImportedExecution | — | — | [src/hooks/api.ts:449](../src/hooks/api.ts#L449) |
+| `useCorrectDraftRecordedAcquisition` | mutation | correctDraftRecordedAcquisition | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | ['opening-reconciliation'], ['opening-statements'], ['tax-reports'], ['opening-reconciliation', accountId, statementId] | [src/hooks/api.ts:522](../src/hooks/api.ts#L522) |
+| `useOpeningStatements` | query | getOpeningStatements | ['opening-statements', accountId, beforeVersion ?? 'latest'] | — | [src/hooks/api.ts:572](../src/hooks/api.ts#L572) |
+| `useSaveOpeningStatement` | mutation | saveOpeningStatement | ['opening-statements', accountId] | ['opening-statements', accountId] | [src/hooks/api.ts:584](../src/hooks/api.ts#L584) |
+| `useConfirmOpeningStatement` | mutation | confirmOpeningStatement | ['opening-statements', accountId], ['opening-reconciliation', accountId, statementId], ['account-trade-capability', accountId], ['live-cash', accountId] | ['opening-statements', accountId], ['opening-reconciliation', accountId, statementId], ['account-trade-capability', accountId], ['live-cash', accountId] | [src/hooks/api.ts:610](../src/hooks/api.ts#L610) |
+| `useOpeningPreview` | mutation | previewAccountOpening | — | — | [src/hooks/api.ts:654](../src/hooks/api.ts#L654) |
+| `useTradingAccounts` | query | getTradingAccounts | ['trading-accounts', includeClosed ? 'all' : 'active'] | — | [src/hooks/api.ts:674](../src/hooks/api.ts#L674) |
+| `useCreateAccount` | mutation | createAccount | ['trading-accounts'] | ['trading-accounts'] | [src/hooks/api.ts:683](../src/hooks/api.ts#L683) |
+| `useDeleteAccount` | mutation | deleteAccount | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'], ['closed-positions'], ['realized-pnl'], ['opening-statements', accountId] | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'], ['closed-positions'], ['realized-pnl'] | [src/hooks/api.ts:695](../src/hooks/api.ts#L695) |
+| `useCloseAccount` | mutation | closeAccount | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'] | ['trading-accounts'], ['user-portfolio'], ['portfolio-history'], ['holdings'] | [src/hooks/api.ts:714](../src/hooks/api.ts#L714) |
+| `useReopenAccount` | mutation | reopenAccount | ['trading-accounts'] | ['trading-accounts'] | [src/hooks/api.ts:728](../src/hooks/api.ts#L728) |
+| `useUpdateAccount` | mutation | updateAccount | ['trading-accounts'] | ['trading-accounts'] | [src/hooks/api.ts:739](../src/hooks/api.ts#L739) |
+| `useLogin` | mutation | login | — | — | [src/hooks/api.ts:752](../src/hooks/api.ts#L752) |
+| `useSignup` | mutation | signup | — | — | [src/hooks/api.ts:770](../src/hooks/api.ts#L770) |
+| `useForgotPassword` | mutation | forgotPassword | — | — | [src/hooks/api.ts:796](../src/hooks/api.ts#L796) |
+| `useResetPassword` | mutation | resetPassword | — | — | [src/hooks/api.ts:804](../src/hooks/api.ts#L804) |
+| `useLogout` | mutation | logout | — | — | [src/hooks/api.ts:815](../src/hooks/api.ts#L815) |
+| `useDeleteCurrentUser` | mutation | deleteCurrentUser | — | — | [src/hooks/api.ts:821](../src/hooks/api.ts#L821) |
+| `useRestoreAccount` | mutation | restoreAccount | — | — | [src/hooks/api.ts:828](../src/hooks/api.ts#L828) |
+| `useCurrentUser` | query | getCurrentUser | ['current-user'] | — | [src/hooks/api.ts:835](../src/hooks/api.ts#L835) |
+| `useUpdateCurrentUser` | mutation | updateCurrentUser | ['current-user'] | ['current-user'] | [src/hooks/api.ts:842](../src/hooks/api.ts#L842) |
+| `useUserPortfolio` | query | getUserPortfolio | ['user-portfolio', accountId ?? 'all'] | — | [src/hooks/api.ts:853](../src/hooks/api.ts#L853) |
+| `usePortfolioHistory` | query | getPortfolioHistory | ['portfolio-history', accountId ?? 'none', exchangeCode ?? 'none',] | — | [src/hooks/api.ts:861](../src/hooks/api.ts#L861) |
+| `useRealizedPnL` | query | getRealizedPnL | ['realized-pnl', accountId ?? 'none', exchangeCode ?? 'none'] | — | [src/hooks/api.ts:876](../src/hooks/api.ts#L876) |
+| `useCreatePortfolioSnapshot` | mutation | createPortfolioSnapshot | ['portfolio-history'] | ['portfolio-history'] | [src/hooks/api.ts:884](../src/hooks/api.ts#L884) |
+| `useHoldings` | query | getHoldings | ['holdings', exchangeName ?? 'all', accountId ?? 'all'] | — | [src/hooks/api.ts:901](../src/hooks/api.ts#L901) |
+| `useIncomeEligibleAssets` | query | getIncomeEligibleAssets | ['income-eligible-assets', accountId] | — | [src/hooks/api.ts:909](../src/hooks/api.ts#L909) |
+| `useClosedPositions` | query | getClosedPositions | ['closed-positions', params.accountId ?? 'all-accounts', params.dateFrom ?? 'all', params.dateTo ?? 'all', params.limit ?? 'default', params.offset ?? 0,] | — | [src/hooks/api.ts:918](../src/hooks/api.ts#L918) |
+| `useCreatePosition` | mutation | createPosition | — | — | [src/hooks/api.ts:932](../src/hooks/api.ts#L932) |
+| `usePostAccountTrade` | mutation | postAccountTrade | ['account-trade-capability', accountId] | ['account-trade-capability', accountId] | [src/hooks/api.ts:942](../src/hooks/api.ts#L942) |
+| `useAccountTradeCapability` | query | getAccountTradeCapability | ['account-trade-capability', accountId, effectiveDate] | — | [src/hooks/api.ts:971](../src/hooks/api.ts#L971) |
+| `useLiveCashTransferReview` | query | getLiveCashTransferReview | ['cash-transfer-review', accountId, operationId] | — | [src/hooks/api.ts:1003](../src/hooks/api.ts#L1003) |
+| `useCorrectLiveCashTransfer` | mutation | correctLiveCashTransfer | ['live-cash', id], ['live-capital-operations', id], ['cash-transfer-review', id], ['account-trade-capability', id] | ['live-cash', id], ['live-capital-operations', id], ['cash-transfer-review', id], ['account-trade-capability', id] | [src/hooks/api.ts:1015](../src/hooks/api.ts#L1015) |
+| `usePostAccountCashTransfer` | mutation | postAccountCashTransfer | ['live-cash', id], ['live-capital-operations', id], ['account-trade-capability', id] | ['live-cash', id], ['live-capital-operations', id], ['account-trade-capability', id] | [src/hooks/api.ts:1057](../src/hooks/api.ts#L1057) |
+| `useLiveFxConversionReview` | query | getLiveFxConversionReview | ['fx-conversion-review', accountId, operationId] | — | [src/hooks/api.ts:1091](../src/hooks/api.ts#L1091) |
+| `useCorrectLiveFxConversion` | mutation | correctLiveFxConversion | ['live-cash', accountId], ['live-capital-operations', accountId], ['fx-conversion-review', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId], ['fx-conversion-review', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | [src/hooks/api.ts:1103](../src/hooks/api.ts#L1103) |
+| `usePostAccountFxConversion` | mutation | postAccountFxConversion | ['fx-conversion-review', accountId], ['live-cash', accountId], ['live-capital-operations', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | ['fx-conversion-review', accountId], ['live-cash', accountId], ['live-capital-operations', accountId], ['cash-transfer-review', accountId], ['account-trade-capability', accountId] | [src/hooks/api.ts:1143](../src/hooks/api.ts#L1143) |
+| `usePostAccountCapitalFlow` | mutation | postAccountCapitalFlow | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1181](../src/hooks/api.ts#L1181) |
+| `usePostAccountIncomeReceipt` | mutation | postAccountIncomeReceipt | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1212](../src/hooks/api.ts#L1212) |
+| `usePostAccountReinvestment` | mutation | postAccountReinvestment | [key, accountId] | [key, accountId] | [src/hooks/api.ts:1243](../src/hooks/api.ts#L1243) |
+| `useLiveReinvestmentReview` | query | getLiveReinvestmentReview | ['reinvestment-review', accountId, operationId] | — | [src/hooks/api.ts:1279](../src/hooks/api.ts#L1279) |
+| `useCorrectLiveReinvestment` | mutation | correctLiveReinvestment | [key, accountId] | [key, accountId] | [src/hooks/api.ts:1292](../src/hooks/api.ts#L1292) |
+| `useCorrectLiveIncomeReceipt` | mutation | correctLiveIncomeReceipt | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1331](../src/hooks/api.ts#L1331) |
+| `useLiveCapitalOperations` | query | getLiveCapitalOperations | ['live-capital-operations', accountId, offset] | — | [src/hooks/api.ts:1364](../src/hooks/api.ts#L1364) |
+| `useCorrectLiveCapitalOperation` | mutation | correctLiveCapitalOperation | ['live-cash', accountId], ['live-capital-operations', accountId] | ['live-cash', accountId], ['live-capital-operations', accountId] | [src/hooks/api.ts:1377](../src/hooks/api.ts#L1377) |
+| `useUpdatePosition` | mutation | updatePosition | — | — | [src/hooks/api.ts:1414](../src/hooks/api.ts#L1414) |
+| `useClosePosition` | mutation | closePosition | — | — | [src/hooks/api.ts:1429](../src/hooks/api.ts#L1429) |
+| `useDeletePosition` | mutation | deletePosition | — | — | [src/hooks/api.ts:1463](../src/hooks/api.ts#L1463) |
+| `useUpdateCloseEvent` | mutation | updateCloseEvent | — | — | [src/hooks/api.ts:1472](../src/hooks/api.ts#L1472) |
+| `useCheckStopLoss` | mutation | checkStopLoss | — | — | [src/hooks/api.ts:1487](../src/hooks/api.ts#L1487) |
+| `useReviewSplitStopLoss` | mutation | reviewSplitAffectedStopLoss | — | — | [src/hooks/api.ts:1505](../src/hooks/api.ts#L1505) |
+| `useAccountSplitHistory` | query | getAccountSplitHistory | ['account-splits', accountId] | — | [src/hooks/api.ts:1532](../src/hooks/api.ts#L1532) |
+| `usePostAccountSplit` | mutation | postAccountSplit | ['account-splits', accountId] | ['account-splits', accountId] | [src/hooks/api.ts:1541](../src/hooks/api.ts#L1541) |
+| `useReverseAccountSplit` | mutation | reverseAccountSplit | ['account-splits', accountId] | ['account-splits', accountId] | [src/hooks/api.ts:1568](../src/hooks/api.ts#L1568) |
+| `useRecalculateDrawdown` | mutation | recalculateDrawdown | — | — | [src/hooks/api.ts:1597](../src/hooks/api.ts#L1597) |
+| `useQuotes` | query | getQuotes | ['quotes', key] | — | [src/hooks/api.ts:1612](../src/hooks/api.ts#L1612) |
+| `useStockSearch` | query | searchStocks | ['stock-search', query, limit] | — | [src/hooks/api.ts:1624](../src/hooks/api.ts#L1624) |
+| `useTaxReports` | query | getTaxReports | ['tax-reports', { includeSuperseded }] | — | [src/hooks/api.ts:1635](../src/hooks/api.ts#L1635) |
+| `useTaxReportDetail` | query | getTaxReportDetail | ['tax-reports', id ?? 'none'] | — | [src/hooks/api.ts:1642](../src/hooks/api.ts#L1642) |
+| `useTaxReportPositionUsage` | query | getTaxReportPositionUsage | ['tax-reports', 'position-usage'] | — | [src/hooks/api.ts:1650](../src/hooks/api.ts#L1650) |
+| `useGenerateTaxReport` | mutation | generateTaxReport | ['tax-reports'] | ['tax-reports'] | [src/hooks/api.ts:1657](../src/hooks/api.ts#L1657) |
+| `useDeleteTaxReport` | mutation | deleteTaxReport | ['tax-reports'] | ['tax-reports'] | [src/hooks/api.ts:1671](../src/hooks/api.ts#L1671) |
+| `useDownloadTaxReportPdf` | mutation | downloadTaxReportPdf | — | — | [src/hooks/api.ts:1682](../src/hooks/api.ts#L1682) |
+| `useStatisticsSummary` | query | getStatisticsSummary | ['statistics-summary', filters] | — | [src/hooks/api.ts:1689](../src/hooks/api.ts#L1689) |
+| `useStatisticsTimeSeries` | query | getStatisticsTimeSeries | ['statistics-timeseries', params.metric, params.granularity ?? 'month', params.filters ?? {},] | — | [src/hooks/api.ts:1701](../src/hooks/api.ts#L1701) |
+| `useStatisticsDistributions` | query | getStatisticsDistributions | ['statistics-distributions', filters] | — | [src/hooks/api.ts:1720](../src/hooks/api.ts#L1720) |
+| `useStatisticsRisk` | query | getStatisticsRisk | ['statistics-risk', filters] | — | [src/hooks/api.ts:1732](../src/hooks/api.ts#L1732) |
+| `useStatisticsBreakdowns` | query | getStatisticsBreakdowns | ['statistics-breakdowns', params.by, params.metric, params.filters ?? {},] | — | [src/hooks/api.ts:1744](../src/hooks/api.ts#L1744) |
+| `useStatisticsClosedTrades` | query | getStatisticsClosedTrades | ['statistics-closed-trades', params.filters ?? {}, params.limit ?? 50, params.offset ?? 0, params.sortBy ?? 'closeDate', params.sortDir ?? 'desc',] | — | [src/hooks/api.ts:1763](../src/hooks/api.ts#L1763) |
+| `useScreener` | query | runScreener | ['screener', filters] | — | [src/hooks/api.ts:1787](../src/hooks/api.ts#L1787) |
+| `useUpcomingDividends` | query | getUpcomingDividends | ['upcoming-dividends', key] | — | [src/hooks/api.ts:1797](../src/hooks/api.ts#L1797) |
+| `useSavedScreens` | query | getSavedScreens | ['saved-screens'] | — | [src/hooks/api.ts:1807](../src/hooks/api.ts#L1807) |
+| `useCreateSavedScreen` | mutation | createSavedScreen | ['saved-screens'] | ['saved-screens'] | [src/hooks/api.ts:1815](../src/hooks/api.ts#L1815) |
+| `useDeleteSavedScreen` | mutation | deleteSavedScreen | ['saved-screens'] | ['saved-screens'] | [src/hooks/api.ts:1831](../src/hooks/api.ts#L1831) |
+| `useWatchlists` | query | getWatchlists | ['watchlists'] | — | [src/hooks/api.ts:1842](../src/hooks/api.ts#L1842) |
+| `useWatchlistDetail` | query | getWatchlist | ['watchlist', id] | — | [src/hooks/api.ts:1850](../src/hooks/api.ts#L1850) |
+| `useCreateWatchlist` | mutation | createWatchlist | ['watchlists'] | ['watchlists'] | [src/hooks/api.ts:1859](../src/hooks/api.ts#L1859) |
+| `useRenameWatchlist` | mutation | renameWatchlist | ['watchlists'], ['watchlist', variables.id] | ['watchlists'], ['watchlist', variables.id] | [src/hooks/api.ts:1869](../src/hooks/api.ts#L1869) |
+| `useDeleteWatchlist` | mutation | deleteWatchlist | ['watchlists'] | ['watchlists'] | [src/hooks/api.ts:1881](../src/hooks/api.ts#L1881) |
+| `useAddWatchlistItem` | mutation | addWatchlistItem | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | [src/hooks/api.ts:1891](../src/hooks/api.ts#L1891) |
+| `useRemoveWatchlistItem` | mutation | removeWatchlistItem | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | ['watchlists'], ['watchlist', variables.watchlistId], ['screener'] | [src/hooks/api.ts:1911](../src/hooks/api.ts#L1911) |
+| `useImports` | query | getImports | ['imports'] | — | [src/hooks/api.ts:1939](../src/hooks/api.ts#L1939) |
+| `useImport` | query | getImport | ['import', id] | — | [src/hooks/api.ts:1946](../src/hooks/api.ts#L1946) |
+| `useCreateImport` | mutation | createImport | ['imports'] | ['imports'] | [src/hooks/api.ts:1954](../src/hooks/api.ts#L1954) |
+| `useResolveImportEvent` | mutation | resolveImportEvent | — | — | [src/hooks/api.ts:1968](../src/hooks/api.ts#L1968) |
+| `useCommitImport` | mutation | commitImport | — | — | [src/hooks/api.ts:1985](../src/hooks/api.ts#L1985) |
+| `useDiscardImport` | mutation | discardImport | ['imports'], ['import', importId] | ['imports'] | [src/hooks/api.ts:2006](../src/hooks/api.ts#L2006) |
 
 ## apiClient methods with no hook
 

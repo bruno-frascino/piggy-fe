@@ -2,31 +2,31 @@
   "artifacts": {
     "api-binding.md": {
       "path": "context/api-binding.md",
-      "sha256": "9a94b5f056359180dfa5e394057b9f23ed165f0b5a99233f22af36a8f10ded31"
+      "sha256": "3bf103723adf4cf6328330e39edfa9df33414ca675e6204be4da9cf85504651e"
     },
     "api-types.ts": {
       "path": "src/lib/generated/api-types.ts",
-      "sha256": "50755720dbf9e85ba593cfe68586597938e4f8b778017d8bf659bf82f9f43cc3"
+      "sha256": "74fbc6de05fde1ce768ff538bcb47f7ce647963b449805d259591787a045509c"
     },
     "component-index.md": {
       "path": "context/component-index.md",
-      "sha256": "ed2dae4824e290619be0027c2c5efc63c6a2bd7bc91719239698ddcc96162293"
+      "sha256": "0fcbf01236e96c07702c94eef56b342740fcad53c84fa179817991d8e920f866"
     },
     "contract-drift.md": {
       "path": "context/contract-drift.md",
-      "sha256": "d230dab057bd559964970d45fd56f9002d556addde3d06349ecf027cbdf6784f"
+      "sha256": "5a67564195117a95567a7ad92cc1eab141dba82edd8873ec98ab8f396974cb01"
     },
     "data-flow.md": {
       "path": "context/data-flow.md",
-      "sha256": "34f7375e2f9ef1edec0d844921209d978a418a966ec579c3601959021077123b"
+      "sha256": "a01f5d81ae663fce2e277d5d3ab1cc3805aa4f3b95a6d68fec5076467ef2c0ec"
     },
     "module-graph.json": {
       "path": "context/module-graph.json",
-      "sha256": "565eea6d4eaf4d413cb21ff7b00e43084373df8ea9b692b154cce55cb9255543"
+      "sha256": "4f56aaffdb7ebc8f63e0cfe642978ceeff6b956abd39eec922a150d92ff15b49"
     },
     "module-graph.md": {
       "path": "context/module-graph.md",
-      "sha256": "3d8fc83af983749f0770342a09b9f270bf87abbede27a509a07dd4a4d49d491b"
+      "sha256": "8ef0300205a8f9526d9c2420c9d86b5aa03adcb6d2a1c26e834426e4eff3e135"
     },
     "route-map.md": {
       "path": "context/route-map.md",
@@ -34,13 +34,13 @@
     },
     "symbol-index.json": {
       "path": "context/symbol-index.json",
-      "sha256": "b46a7c90e1830097340e1dca9049a70c774977e6842f8d8f1f89d68da7859fb9"
+      "sha256": "1a2d1a608f626c4989389690cde78b7b69f675bfcb0ad82ba6753e088c9d0206"
     },
     "unused.json": {
       "path": "context/unused.json",
-      "sha256": "ff634f1a7018ea355d0e6d8cb145e3ee2c6c5b074971b8ace066eddd2547e1fa"
+      "sha256": "8485c5ea4c974ee10b27ca0ae76b8c1098018e5f43b489ba8019317c617387bc"
     }
   },
-  "generatedAt": "2026-11-22T00:39:57.561Z",
+  "generatedAt": "2026-12-24T05:50:28.491Z",
   "generatorVersion": 1
 }

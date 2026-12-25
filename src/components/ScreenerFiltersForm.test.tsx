@@ -51,7 +51,7 @@ beforeEach(() => {
 describe('ScreenerFiltersForm', () => {
   it('defaults to filter mode and submits sector/industry filters', () => {
     const onSearch = vi.fn();
-    render(<ScreenerFiltersForm onSearch={onSearch} />);
+    render(<ScreenerFiltersForm onSearch={onSearch} advancedFeaturesEnabled />);
     expect(screen.getByRole('group', { name: 'Search mode' })).toHaveClass(
       'segmented-control'
     );
@@ -65,7 +65,7 @@ describe('ScreenerFiltersForm', () => {
 
   it('switches to symbol mode and submits a trimmed symbol query', () => {
     const onSearch = vi.fn();
-    render(<ScreenerFiltersForm onSearch={onSearch} />);
+    render(<ScreenerFiltersForm onSearch={onSearch} advancedFeaturesEnabled />);
 
     fireEvent.click(screen.getByRole('button', { name: 'By symbol' }));
     fireEvent.change(screen.getByPlaceholderText('Symbol or company name'), {
@@ -78,7 +78,7 @@ describe('ScreenerFiltersForm', () => {
 
   it('does not submit an empty symbol query', () => {
     const onSearch = vi.fn();
-    render(<ScreenerFiltersForm onSearch={onSearch} />);
+    render(<ScreenerFiltersForm onSearch={onSearch} advancedFeaturesEnabled />);
 
     fireEvent.click(screen.getByRole('button', { name: 'By symbol' }));
     fireEvent.click(screen.getByRole('button', { name: 'Search' }));
@@ -87,7 +87,13 @@ describe('ScreenerFiltersForm', () => {
   });
 
   it('disables inputs and the search button when disabled', () => {
-    render(<ScreenerFiltersForm onSearch={vi.fn()} disabled />);
+    render(
+      <ScreenerFiltersForm
+        onSearch={vi.fn()}
+        advancedFeaturesEnabled
+        disabled
+      />
+    );
 
     expect(screen.getByRole('button', { name: 'Search' })).toBeDisabled();
   });
@@ -98,7 +104,7 @@ describe('ScreenerFiltersForm', () => {
       name: 'My Screen',
       filters: {},
     });
-    render(<ScreenerFiltersForm onSearch={vi.fn()} />);
+    render(<ScreenerFiltersForm onSearch={vi.fn()} advancedFeaturesEnabled />);
 
     fireEvent.click(
       screen.getByRole('button', { name: 'Save current filters' })
@@ -122,11 +128,36 @@ describe('ScreenerFiltersForm', () => {
       data: [{ id: 's1', name: 'Tech Div', filters: { sector: 'Technology' } }],
     });
     const onSearch = vi.fn();
-    render(<ScreenerFiltersForm onSearch={onSearch} />);
+    render(<ScreenerFiltersForm onSearch={onSearch} advancedFeaturesEnabled />);
 
     fireEvent.click(screen.getByRole('button', { name: 'Saved screens' }));
     fireEvent.click(screen.getByText('Tech Div'));
 
     expect(onSearch).toHaveBeenCalledWith({ sector: 'Technology' });
+  });
+
+  it('keeps basic symbol search available when advanced market data is disabled', () => {
+    const onSearch = vi.fn();
+    render(
+      <ScreenerFiltersForm
+        onSearch={onSearch}
+        advancedFeaturesEnabled={false}
+      />
+    );
+
+    expect(
+      screen.queryByRole('group', { name: 'Search mode' })
+    ).not.toBeInTheDocument();
+    expect(screen.queryByText('Market cap min')).not.toBeInTheDocument();
+    expect(
+      screen.getByPlaceholderText('Symbol or company name')
+    ).toBeInTheDocument();
+
+    fireEvent.change(screen.getByPlaceholderText('Symbol or company name'), {
+      target: { value: 'BHP.AX' },
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Search' }));
+
+    expect(onSearch).toHaveBeenCalledWith({ symbol: 'BHP.AX' });
   });
 });

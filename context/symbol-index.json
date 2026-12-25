@@ -207,6 +207,15 @@
     "startLine": 35
   },
   {
+    "endLine": 211,
+    "file": "src/components/AccountValuationDialog.tsx",
+    "jsdoc": "",
+    "kind": "FunctionDeclaration",
+    "name": "default",
+    "signature": "export default function AccountValuationDialog(",
+    "startLine": 56
+  },
+  {
     "endLine": 40,
     "file": "src/components/AddHoldingsDialog.tsx",
     "jsdoc": "",
@@ -288,22 +297,22 @@
     "startLine": 10
   },
   {
-    "endLine": 83,
+    "endLine": 84,
     "file": "src/components/DashboardView.tsx",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "ExchangeDefinition",
     "signature": "export interface ExchangeDefinition",
-    "startLine": 77
+    "startLine": 78
   },
   {
-    "endLine": 1017,
+    "endLine": 1037,
     "file": "src/components/DashboardView.tsx",
     "jsdoc": "",
     "kind": "FunctionDeclaration",
     "name": "default",
     "signature": "export default function DashboardView()",
-    "startLine": 93
+    "startLine": 94
   },
   {
     "endLine": 150,
@@ -621,13 +630,13 @@
     "startLine": 26
   },
   {
-    "endLine": 298,
+    "endLine": 303,
     "file": "src/components/ScreenerFiltersForm.tsx",
     "jsdoc": "Toggles between a plain symbol/name lookup and fundamental-criteria filtering (market cap, dividend, sector, industry) — the two are mutually exclusive on the backend.",
     "kind": "FunctionDeclaration",
     "name": "default",
     "signature": "export default function ScreenerFiltersForm(",
-    "startLine": 34
+    "startLine": 35
   },
   {
     "endLine": 109,
@@ -639,13 +648,13 @@
     "startLine": 27
   },
   {
-    "endLine": 114,
+    "endLine": 124,
     "file": "src/components/ScreenerView.tsx",
     "jsdoc": "Top-level Screener page: market-wide stock discovery plus the user's named watchlists, nested under one route/nav entry (mobile-first — avoids a crowded bottom tab bar).",
     "kind": "FunctionDeclaration",
     "name": "default",
     "signature": "export default function ScreenerView()",
-    "startLine": 41
+    "startLine": 44
   },
   {
     "endLine": 1216,
@@ -702,913 +711,922 @@
     "startLine": 55
   },
   {
-    "endLine": 74,
+    "endLine": 70,
+    "file": "src/hooks/api.ts",
+    "jsdoc": "",
+    "kind": "VariableDeclaration",
+    "name": "useAccountValuation",
+    "signature": "useAccountValuation = (accountId: string, enabled = true) => useQuery(",
+    "startLine": 63
+  },
+  {
+    "endLine": 83,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useKrakenAssetSearch",
     "signature": "useKrakenAssetSearch = ( q: string, quote: CryptoQuote, enabled = true ) => useQuery(",
-    "startLine": 63
+    "startLine": 72
   },
   {
-    "endLine": 104,
+    "endLine": 113,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useDraftOpeningReconciliation",
     "signature": "useDraftOpeningReconciliation = ( accountId: string, statementId: string, enabled = true ) => useQuery(",
-    "startLine": 91
+    "startLine": 100
   },
   {
-    "endLine": 127,
+    "endLine": 136,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePreviewDraftCashEvidence",
     "signature": "usePreviewDraftCashEvidence = () => useMutation(",
-    "startLine": 106
+    "startLine": 115
   },
   {
-    "endLine": 155,
+    "endLine": 164,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useRecordDraftCashEvidence",
     "signature": "useRecordDraftCashEvidence = () =>",
-    "startLine": 129
+    "startLine": 138
   },
   {
-    "endLine": 187,
+    "endLine": 196,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useSaveDraftReconciliationCashOperation",
     "signature": "useSaveDraftReconciliationCashOperation = () =>",
-    "startLine": 157
+    "startLine": 166
   },
   {
-    "endLine": 228,
+    "endLine": 237,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectDraftReconciliationCashOperation",
     "signature": "useCorrectDraftReconciliationCashOperation = () =>",
-    "startLine": 189
+    "startLine": 198
   },
   {
-    "endLine": 269,
+    "endLine": 278,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectDraftImportedExecutionCash",
     "signature": "useCorrectDraftImportedExecutionCash = () =>",
-    "startLine": 230
+    "startLine": 239
   },
   {
-    "endLine": 304,
+    "endLine": 313,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStageDraftImportedExecutionCash",
     "signature": "useStageDraftImportedExecutionCash = () =>",
-    "startLine": 271
+    "startLine": 280
   },
   {
-    "endLine": 345,
+    "endLine": 354,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStageDraftManualExecutionCash",
     "signature": "useStageDraftManualExecutionCash = () =>",
-    "startLine": 306
+    "startLine": 315
   },
   {
-    "endLine": 395,
+    "endLine": 404,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectDraftRecordedSale",
     "signature": "useCorrectDraftRecordedSale = () =>",
-    "startLine": 347
+    "startLine": 356
   },
   {
-    "endLine": 406,
+    "endLine": 415,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveManualSale",
     "signature": "useCorrectLiveManualSale = () =>",
-    "startLine": 397
+    "startLine": 406
   },
   {
-    "endLine": 416,
+    "endLine": 425,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useVoidLiveManualTrade",
     "signature": "useVoidLiveManualTrade = () => useCorrectLiveManualExecution< ManualTradeVoidInput,",
-    "startLine": 408
+    "startLine": 417
   },
   {
-    "endLine": 424,
+    "endLine": 433,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useLiveManualTradeVoids",
     "signature": "useLiveManualTradeVoids = (accountId: string, offset = 0) => useQuery(",
-    "startLine": 418
+    "startLine": 427
   },
   {
-    "endLine": 438,
+    "endLine": 447,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveManualAcquisition",
     "signature": "useCorrectLiveManualAcquisition = () =>",
-    "startLine": 426
+    "startLine": 435
   },
   {
-    "endLine": 449,
+    "endLine": 458,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveImportedExecution",
     "signature": "useCorrectLiveImportedExecution = () =>",
-    "startLine": 440
+    "startLine": 449
   },
   {
-    "endLine": 561,
+    "endLine": 570,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectDraftRecordedAcquisition",
     "signature": "useCorrectDraftRecordedAcquisition = () =>",
-    "startLine": 513
+    "startLine": 522
   },
   {
-    "endLine": 573,
+    "endLine": 582,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useOpeningStatements",
     "signature": "useOpeningStatements = ( accountId: string, beforeVersion?: number ) => useQuery(",
-    "startLine": 563
+    "startLine": 572
   },
   {
-    "endLine": 599,
+    "endLine": 608,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useSaveOpeningStatement",
     "signature": "useSaveOpeningStatement = () =>",
-    "startLine": 575
+    "startLine": 584
   },
   {
-    "endLine": 643,
+    "endLine": 652,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useConfirmOpeningStatement",
     "signature": "useConfirmOpeningStatement = () =>",
-    "startLine": 601
-  },
-  {
-    "endLine": 663,
-    "file": "src/hooks/api.ts",
-    "jsdoc": "",
-    "kind": "VariableDeclaration",
-    "name": "useOpeningPreview",
-    "signature": "useOpeningPreview = () => useMutation(",
-    "startLine": 645
+    "startLine": 610
   },
   {
     "endLine": 672,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
-    "name": "useTradingAccounts",
-    "signature": "useTradingAccounts = (includeClosed = false, enabled = true) =>",
-    "startLine": 665
+    "name": "useOpeningPreview",
+    "signature": "useOpeningPreview = () => useMutation(",
+    "startLine": 654
   },
   {
-    "endLine": 684,
+    "endLine": 681,
+    "file": "src/hooks/api.ts",
+    "jsdoc": "",
+    "kind": "VariableDeclaration",
+    "name": "useTradingAccounts",
+    "signature": "useTradingAccounts = (includeClosed = false, enabled = true) =>",
+    "startLine": 674
+  },
+  {
+    "endLine": 693,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCreateAccount",
     "signature": "useCreateAccount = () =>",
-    "startLine": 674
+    "startLine": 683
   },
   {
-    "endLine": 703,
+    "endLine": 712,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useDeleteAccount",
     "signature": "useDeleteAccount = () =>",
-    "startLine": 686
+    "startLine": 695
   },
   {
-    "endLine": 717,
+    "endLine": 726,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCloseAccount",
     "signature": "useCloseAccount = () =>",
-    "startLine": 705
+    "startLine": 714
   },
   {
-    "endLine": 728,
+    "endLine": 737,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useReopenAccount",
     "signature": "useReopenAccount = () =>",
-    "startLine": 719
+    "startLine": 728
   },
   {
-    "endLine": 740,
+    "endLine": 749,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useUpdateAccount",
     "signature": "useUpdateAccount = () =>",
-    "startLine": 730
+    "startLine": 739
   },
   {
-    "endLine": 758,
+    "endLine": 767,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useLogin",
     "signature": "useLogin = () =>",
-    "startLine": 743
+    "startLine": 752
   },
   {
-    "endLine": 784,
+    "endLine": 793,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useSignup",
     "signature": "useSignup = () =>",
-    "startLine": 761
+    "startLine": 770
   },
   {
-    "endLine": 792,
+    "endLine": 801,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useForgotPassword",
     "signature": "useForgotPassword = () =>",
-    "startLine": 787
+    "startLine": 796
   },
   {
-    "endLine": 804,
+    "endLine": 813,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useResetPassword",
     "signature": "useResetPassword = () =>",
-    "startLine": 795
+    "startLine": 804
   },
   {
-    "endLine": 810,
+    "endLine": 819,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useLogout",
     "signature": "useLogout = () =>",
-    "startLine": 806
+    "startLine": 815
   },
   {
-    "endLine": 817,
+    "endLine": 826,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useDeleteCurrentUser",
     "signature": "useDeleteCurrentUser = () =>",
-    "startLine": 812
+    "startLine": 821
   },
   {
-    "endLine": 824,
+    "endLine": 833,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useRestoreAccount",
     "signature": "useRestoreAccount = () =>",
-    "startLine": 819
+    "startLine": 828
   },
   {
-    "endLine": 831,
+    "endLine": 840,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCurrentUser",
     "signature": "useCurrentUser = () =>",
-    "startLine": 826
+    "startLine": 835
   },
   {
-    "endLine": 842,
+    "endLine": 851,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useUpdateCurrentUser",
     "signature": "useUpdateCurrentUser = () =>",
-    "startLine": 833
+    "startLine": 842
   },
   {
-    "endLine": 850,
+    "endLine": 859,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useUserPortfolio",
     "signature": "useUserPortfolio = (accountId?: string) =>",
-    "startLine": 844
+    "startLine": 853
   },
   {
-    "endLine": 865,
+    "endLine": 874,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePortfolioHistory",
     "signature": "usePortfolioHistory = ( accountId?: string, exchangeCode?: string ) =>",
-    "startLine": 852
+    "startLine": 861
   },
   {
-    "endLine": 873,
+    "endLine": 882,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useRealizedPnL",
     "signature": "useRealizedPnL = (accountId?: string, exchangeCode?: string) =>",
-    "startLine": 867
+    "startLine": 876
   },
   {
-    "endLine": 890,
+    "endLine": 899,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCreatePortfolioSnapshot",
     "signature": "useCreatePortfolioSnapshot = () =>",
-    "startLine": 875
-  },
-  {
-    "endLine": 898,
-    "file": "src/hooks/api.ts",
-    "jsdoc": "",
-    "kind": "VariableDeclaration",
-    "name": "useHoldings",
-    "signature": "useHoldings = (exchangeName?: string, accountId?: string) =>",
-    "startLine": 892
+    "startLine": 884
   },
   {
     "endLine": 907,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
-    "name": "useIncomeEligibleAssets",
-    "signature": "useIncomeEligibleAssets = (accountId: string) => useQuery(",
-    "startLine": 900
+    "name": "useHoldings",
+    "signature": "useHoldings = (exchangeName?: string, accountId?: string) =>",
+    "startLine": 901
   },
   {
-    "endLine": 921,
+    "endLine": 916,
+    "file": "src/hooks/api.ts",
+    "jsdoc": "",
+    "kind": "VariableDeclaration",
+    "name": "useIncomeEligibleAssets",
+    "signature": "useIncomeEligibleAssets = (accountId: string) => useQuery(",
+    "startLine": 909
+  },
+  {
+    "endLine": 930,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useClosedPositions",
     "signature": "useClosedPositions = (params: ClosedTradesQuery =",
-    "startLine": 909
+    "startLine": 918
   },
   {
-    "endLine": 931,
+    "endLine": 940,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCreatePosition",
     "signature": "useCreatePosition = () =>",
-    "startLine": 923
+    "startLine": 932
   },
   {
-    "endLine": 960,
+    "endLine": 969,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePostAccountTrade",
     "signature": "usePostAccountTrade = () =>",
-    "startLine": 933
+    "startLine": 942
   },
   {
-    "endLine": 992,
+    "endLine": 1001,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useAccountTradeCapability",
     "signature": "useAccountTradeCapability = ( accountId: string, effectiveDate: string, enabled = true ) =>",
-    "startLine": 962
+    "startLine": 971
   },
   {
-    "endLine": 1004,
+    "endLine": 1013,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useLiveCashTransferReview",
     "signature": "useLiveCashTransferReview = ( accountId: string, operationId: string ) => useQuery<LiveCashTransferReview>(",
-    "startLine": 994
+    "startLine": 1003
   },
   {
-    "endLine": 1046,
+    "endLine": 1055,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveCashTransfer",
     "signature": "useCorrectLiveCashTransfer = () =>",
-    "startLine": 1006
+    "startLine": 1015
   },
   {
-    "endLine": 1080,
+    "endLine": 1089,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePostAccountCashTransfer",
     "signature": "usePostAccountCashTransfer = () =>",
-    "startLine": 1048
+    "startLine": 1057
   },
   {
-    "endLine": 1092,
+    "endLine": 1101,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useLiveFxConversionReview",
     "signature": "useLiveFxConversionReview = ( accountId: string, operationId: string ) => useQuery<LiveFxConversionReview>(",
-    "startLine": 1082
+    "startLine": 1091
   },
   {
-    "endLine": 1132,
+    "endLine": 1141,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveFxConversion",
     "signature": "useCorrectLiveFxConversion = () =>",
-    "startLine": 1094
+    "startLine": 1103
   },
   {
-    "endLine": 1170,
+    "endLine": 1179,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePostAccountFxConversion",
     "signature": "usePostAccountFxConversion = () =>",
-    "startLine": 1134
+    "startLine": 1143
   },
   {
-    "endLine": 1201,
+    "endLine": 1210,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePostAccountCapitalFlow",
     "signature": "usePostAccountCapitalFlow = () =>",
-    "startLine": 1172
+    "startLine": 1181
   },
   {
-    "endLine": 1232,
+    "endLine": 1241,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePostAccountIncomeReceipt",
     "signature": "usePostAccountIncomeReceipt = () =>",
-    "startLine": 1203
+    "startLine": 1212
   },
   {
-    "endLine": 1268,
+    "endLine": 1277,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePostAccountReinvestment",
     "signature": "usePostAccountReinvestment = () =>",
-    "startLine": 1234
+    "startLine": 1243
   },
   {
-    "endLine": 1281,
+    "endLine": 1290,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useLiveReinvestmentReview",
     "signature": "useLiveReinvestmentReview = ( accountId: string, operationId: string ) => useQuery(",
-    "startLine": 1270
+    "startLine": 1279
   },
   {
-    "endLine": 1320,
+    "endLine": 1329,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveReinvestment",
     "signature": "useCorrectLiveReinvestment = () =>",
-    "startLine": 1283
+    "startLine": 1292
   },
   {
-    "endLine": 1353,
+    "endLine": 1362,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveIncomeReceipt",
     "signature": "useCorrectLiveIncomeReceipt = () =>",
-    "startLine": 1322
+    "startLine": 1331
   },
   {
-    "endLine": 1366,
+    "endLine": 1375,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useLiveCapitalOperations",
     "signature": "useLiveCapitalOperations = ( accountId: string, offset = 0, enabled = true ) => useQuery(",
-    "startLine": 1355
+    "startLine": 1364
   },
   {
-    "endLine": 1403,
+    "endLine": 1412,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCorrectLiveCapitalOperation",
     "signature": "useCorrectLiveCapitalOperation = () =>",
-    "startLine": 1368
+    "startLine": 1377
   },
   {
-    "endLine": 1418,
+    "endLine": 1427,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useUpdatePosition",
     "signature": "useUpdatePosition = () =>",
-    "startLine": 1405
-  },
-  {
-    "endLine": 1452,
-    "file": "src/hooks/api.ts",
-    "jsdoc": "",
-    "kind": "VariableDeclaration",
-    "name": "useClosePosition",
-    "signature": "useClosePosition = () =>",
-    "startLine": 1420
+    "startLine": 1414
   },
   {
     "endLine": 1461,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
-    "name": "useDeletePosition",
-    "signature": "useDeletePosition = () =>",
-    "startLine": 1454
+    "name": "useClosePosition",
+    "signature": "useClosePosition = () =>",
+    "startLine": 1429
   },
   {
-    "endLine": 1476,
+    "endLine": 1470,
+    "file": "src/hooks/api.ts",
+    "jsdoc": "",
+    "kind": "VariableDeclaration",
+    "name": "useDeletePosition",
+    "signature": "useDeletePosition = () =>",
+    "startLine": 1463
+  },
+  {
+    "endLine": 1485,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useUpdateCloseEvent",
     "signature": "useUpdateCloseEvent = () =>",
-    "startLine": 1463
+    "startLine": 1472
   },
   {
-    "endLine": 1494,
+    "endLine": 1503,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCheckStopLoss",
     "signature": "useCheckStopLoss = () =>",
-    "startLine": 1478
-  },
-  {
-    "endLine": 1521,
-    "file": "src/hooks/api.ts",
-    "jsdoc": "",
-    "kind": "VariableDeclaration",
-    "name": "useReviewSplitStopLoss",
-    "signature": "useReviewSplitStopLoss = () =>",
-    "startLine": 1496
+    "startLine": 1487
   },
   {
     "endLine": 1530,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
-    "name": "useAccountSplitHistory",
-    "signature": "useAccountSplitHistory = (accountId: string, enabled = true) => useQuery(",
-    "startLine": 1523
+    "name": "useReviewSplitStopLoss",
+    "signature": "useReviewSplitStopLoss = () =>",
+    "startLine": 1505
   },
   {
-    "endLine": 1557,
+    "endLine": 1539,
+    "file": "src/hooks/api.ts",
+    "jsdoc": "",
+    "kind": "VariableDeclaration",
+    "name": "useAccountSplitHistory",
+    "signature": "useAccountSplitHistory = (accountId: string, enabled = true) => useQuery(",
+    "startLine": 1532
+  },
+  {
+    "endLine": 1566,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "usePostAccountSplit",
     "signature": "usePostAccountSplit = () =>",
-    "startLine": 1532
+    "startLine": 1541
   },
   {
-    "endLine": 1586,
+    "endLine": 1595,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useReverseAccountSplit",
     "signature": "useReverseAccountSplit = () =>",
-    "startLine": 1559
+    "startLine": 1568
   },
   {
-    "endLine": 1601,
+    "endLine": 1610,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useRecalculateDrawdown",
     "signature": "useRecalculateDrawdown = () =>",
-    "startLine": 1588
+    "startLine": 1597
   },
   {
-    "endLine": 1613,
+    "endLine": 1622,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useQuotes",
     "signature": "useQuotes = (symbols: string[]) =>",
-    "startLine": 1603
+    "startLine": 1612
   },
   {
-    "endLine": 1623,
+    "endLine": 1632,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStockSearch",
     "signature": "useStockSearch = (query: string, limit = 10) =>",
-    "startLine": 1615
+    "startLine": 1624
   },
   {
-    "endLine": 1631,
+    "endLine": 1640,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useTaxReports",
     "signature": "useTaxReports = (includeSuperseded = false) =>",
-    "startLine": 1626
+    "startLine": 1635
   },
   {
-    "endLine": 1639,
+    "endLine": 1648,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useTaxReportDetail",
     "signature": "useTaxReportDetail = (id?: string) =>",
-    "startLine": 1633
+    "startLine": 1642
   },
   {
-    "endLine": 1646,
+    "endLine": 1655,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useTaxReportPositionUsage",
     "signature": "useTaxReportPositionUsage = () =>",
-    "startLine": 1641
+    "startLine": 1650
   },
   {
-    "endLine": 1660,
+    "endLine": 1669,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useGenerateTaxReport",
     "signature": "useGenerateTaxReport = () =>",
-    "startLine": 1648
+    "startLine": 1657
   },
   {
-    "endLine": 1671,
+    "endLine": 1680,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useDeleteTaxReport",
     "signature": "useDeleteTaxReport = () =>",
-    "startLine": 1662
+    "startLine": 1671
   },
   {
-    "endLine": 1677,
+    "endLine": 1686,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useDownloadTaxReportPdf",
     "signature": "useDownloadTaxReportPdf = () =>",
-    "startLine": 1673
+    "startLine": 1682
   },
   {
-    "endLine": 1690,
+    "endLine": 1699,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStatisticsSummary",
     "signature": "useStatisticsSummary = ( filters: StatisticsFilters =",
-    "startLine": 1680
+    "startLine": 1689
   },
   {
-    "endLine": 1709,
+    "endLine": 1718,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStatisticsTimeSeries",
     "signature": "useStatisticsTimeSeries = (params:",
-    "startLine": 1692
+    "startLine": 1701
   },
   {
-    "endLine": 1721,
+    "endLine": 1730,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStatisticsDistributions",
     "signature": "useStatisticsDistributions = ( filters: StatisticsFilters =",
-    "startLine": 1711
+    "startLine": 1720
   },
   {
-    "endLine": 1733,
+    "endLine": 1742,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStatisticsRisk",
     "signature": "useStatisticsRisk = ( filters: StatisticsFilters =",
-    "startLine": 1723
+    "startLine": 1732
   },
   {
-    "endLine": 1752,
+    "endLine": 1761,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStatisticsBreakdowns",
     "signature": "useStatisticsBreakdowns = (params:",
-    "startLine": 1735
+    "startLine": 1744
   },
   {
-    "endLine": 1775,
+    "endLine": 1784,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useStatisticsClosedTrades",
     "signature": "useStatisticsClosedTrades = (params:",
-    "startLine": 1754
+    "startLine": 1763
   },
   {
-    "endLine": 1786,
+    "endLine": 1795,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useScreener",
     "signature": "useScreener = (filters: ScreenerFilters, enabled = true) =>",
-    "startLine": 1778
+    "startLine": 1787
   },
   {
-    "endLine": 1796,
+    "endLine": 1805,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useUpcomingDividends",
     "signature": "useUpcomingDividends = (symbols: string[], enabled = true) =>",
-    "startLine": 1788
+    "startLine": 1797
   },
   {
-    "endLine": 1804,
+    "endLine": 1813,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useSavedScreens",
     "signature": "useSavedScreens = () =>",
-    "startLine": 1798
+    "startLine": 1807
   },
   {
-    "endLine": 1820,
+    "endLine": 1829,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCreateSavedScreen",
     "signature": "useCreateSavedScreen = () =>",
-    "startLine": 1806
-  },
-  {
-    "endLine": 1830,
-    "file": "src/hooks/api.ts",
-    "jsdoc": "",
-    "kind": "VariableDeclaration",
-    "name": "useDeleteSavedScreen",
-    "signature": "useDeleteSavedScreen = () =>",
-    "startLine": 1822
+    "startLine": 1815
   },
   {
     "endLine": 1839,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
-    "name": "useWatchlists",
-    "signature": "useWatchlists = () =>",
-    "startLine": 1833
+    "name": "useDeleteSavedScreen",
+    "signature": "useDeleteSavedScreen = () =>",
+    "startLine": 1831
   },
   {
     "endLine": 1848,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
-    "name": "useWatchlistDetail",
-    "signature": "useWatchlistDetail = (id?: string) =>",
-    "startLine": 1841
+    "name": "useWatchlists",
+    "signature": "useWatchlists = () =>",
+    "startLine": 1842
   },
   {
-    "endLine": 1858,
+    "endLine": 1857,
+    "file": "src/hooks/api.ts",
+    "jsdoc": "",
+    "kind": "VariableDeclaration",
+    "name": "useWatchlistDetail",
+    "signature": "useWatchlistDetail = (id?: string) =>",
+    "startLine": 1850
+  },
+  {
+    "endLine": 1867,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCreateWatchlist",
     "signature": "useCreateWatchlist = () =>",
-    "startLine": 1850
+    "startLine": 1859
   },
   {
-    "endLine": 1870,
+    "endLine": 1879,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useRenameWatchlist",
     "signature": "useRenameWatchlist = () =>",
-    "startLine": 1860
+    "startLine": 1869
   },
   {
-    "endLine": 1880,
+    "endLine": 1889,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useDeleteWatchlist",
     "signature": "useDeleteWatchlist = () =>",
-    "startLine": 1872
+    "startLine": 1881
   },
   {
-    "endLine": 1900,
+    "endLine": 1909,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useAddWatchlistItem",
     "signature": "useAddWatchlistItem = () =>",
-    "startLine": 1882
+    "startLine": 1891
   },
   {
-    "endLine": 1920,
+    "endLine": 1929,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useRemoveWatchlistItem",
     "signature": "useRemoveWatchlistItem = () =>",
-    "startLine": 1902
+    "startLine": 1911
   },
   {
-    "endLine": 1935,
+    "endLine": 1944,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useImports",
     "signature": "useImports = () => useQuery(",
-    "startLine": 1930
+    "startLine": 1939
   },
   {
-    "endLine": 1943,
+    "endLine": 1952,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useImport",
     "signature": "useImport = (id: string | undefined) => useQuery(",
-    "startLine": 1937
+    "startLine": 1946
   },
   {
-    "endLine": 1957,
+    "endLine": 1966,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCreateImport",
     "signature": "useCreateImport = () =>",
-    "startLine": 1945
+    "startLine": 1954
   },
   {
-    "endLine": 1974,
+    "endLine": 1983,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useResolveImportEvent",
     "signature": "useResolveImportEvent = (importId: string) =>",
-    "startLine": 1959
+    "startLine": 1968
   },
   {
-    "endLine": 1995,
+    "endLine": 2004,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useCommitImport",
     "signature": "useCommitImport = (importId: string) =>",
-    "startLine": 1976
+    "startLine": 1985
   },
   {
-    "endLine": 2006,
+    "endLine": 2015,
     "file": "src/hooks/api.ts",
     "jsdoc": "",
     "kind": "VariableDeclaration",
     "name": "useDiscardImport",
     "signature": "useDiscardImport = (importId: string) =>",
-    "startLine": 1997
+    "startLine": 2006
   },
   {
     "endLine": 47,
@@ -1728,13 +1746,13 @@
     "startLine": 23
   },
   {
-    "endLine": 366,
+    "endLine": 377,
     "file": "src/lib/api/accounts.ts",
     "jsdoc": "",
     "kind": "FunctionDeclaration",
     "name": "createAccountsApi",
     "signature": "export function createAccountsApi(client: AxiosInstance)",
-    "startLine": 28
+    "startLine": 29
   },
   {
     "endLine": 64,
@@ -2160,7 +2178,7 @@
     "startLine": 28
   },
   {
-    "endLine": 7180,
+    "endLine": 7357,
     "file": "src/lib/generated/api-types.ts",
     "jsdoc": "GENERATED from contracts/openapi.json by scripts/context/generate-api-types.ts. REFERENCE ONLY — never import this file from app code (components/hooks/pages). src/lib/types.ts is the manually mirrored source of truth (see docs/adr/0007-manual-types-mirror.md). See context/contract-drift.md for a report of any drift between the two.",
     "kind": "InterfaceDeclaration",
@@ -2169,40 +2187,40 @@
     "startLine": 7
   },
   {
-    "endLine": 7181,
+    "endLine": 7358,
     "file": "src/lib/generated/api-types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "webhooks",
     "signature": "export type webhooks = Record<string, never>;",
-    "startLine": 7181
+    "startLine": 7358
   },
   {
-    "endLine": 7565,
+    "endLine": 7742,
     "file": "src/lib/generated/api-types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "components",
     "signature": "export interface components",
-    "startLine": 7182
+    "startLine": 7359
   },
   {
-    "endLine": 7566,
+    "endLine": 7743,
     "file": "src/lib/generated/api-types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "$defs",
     "signature": "export type $defs = Record<string, never>;",
-    "startLine": 7566
+    "startLine": 7743
   },
   {
-    "endLine": 7567,
+    "endLine": 7744,
     "file": "src/lib/generated/api-types.ts",
     "jsdoc": "",
     "kind": "TypeAliasDeclaration",
     "name": "operations",
     "signature": "export type operations = Record<string, never>;",
-    "startLine": 7567
+    "startLine": 7744
   },
   {
     "endLine": 5,
@@ -3991,197 +4009,260 @@
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
-    "name": "DraftCashEvidenceComparison",
-    "signature": "export interface DraftCashEvidenceComparison",
+    "name": "AccountValuationIssue",
+    "signature": "export interface AccountValuationIssue",
     "startLine": 1485
   },
   {
-    "endLine": 1507,
+    "endLine": 1515,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountValuationHolding",
+    "signature": "export interface AccountValuationHolding",
+    "startLine": 1496
+  },
+  {
+    "endLine": 1535,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AsxQuoteObservation",
+    "signature": "export interface AsxQuoteObservation",
+    "startLine": 1517
+  },
+  {
+    "endLine": 1547,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "KrakenQuoteObservation",
+    "signature": "export interface KrakenQuoteObservation",
+    "startLine": 1537
+  },
+  {
+    "endLine": 1560,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "ValuationFxObservation",
+    "signature": "export interface ValuationFxObservation",
+    "startLine": 1549
+  },
+  {
+    "endLine": 1569,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountValuationCash",
+    "signature": "export interface AccountValuationCash",
+    "startLine": 1562
+  },
+  {
+    "endLine": 1585,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "AccountValuation",
+    "signature": "export interface AccountValuation",
+    "startLine": 1571
+  },
+  {
+    "endLine": 1596,
+    "file": "src/lib/types.ts",
+    "jsdoc": "",
+    "kind": "InterfaceDeclaration",
+    "name": "DraftCashEvidenceComparison",
+    "signature": "export interface DraftCashEvidenceComparison",
+    "startLine": 1587
+  },
+  {
+    "endLine": 1609,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceRecord",
     "signature": "export interface DraftCashEvidenceRecord",
-    "startLine": 1496
+    "startLine": 1598
   },
   {
-    "endLine": 1518,
+    "endLine": 1620,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftSaleCorrectionInput",
     "signature": "export interface DraftSaleCorrectionInput",
-    "startLine": 1509
+    "startLine": 1611
   },
   {
-    "endLine": 1522,
+    "endLine": 1624,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftAcquisitionCorrectionInput",
     "signature": "export interface DraftAcquisitionCorrectionInput extends DraftSaleCorrectionInput",
-    "startLine": 1520
+    "startLine": 1622
   },
   {
-    "endLine": 1533,
+    "endLine": 1635,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftExecutionSnapshot",
     "signature": "export interface DraftExecutionSnapshot",
-    "startLine": 1524
+    "startLine": 1626
   },
   {
-    "endLine": 1543,
+    "endLine": 1645,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftExecutionAudit",
     "signature": "export interface DraftExecutionAudit",
-    "startLine": 1535
+    "startLine": 1637
   },
   {
-    "endLine": 1655,
+    "endLine": 1757,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftOpeningReconciliation",
     "signature": "export interface DraftOpeningReconciliation",
-    "startLine": 1545
+    "startLine": 1647
   },
   {
-    "endLine": 1661,
+    "endLine": 1763,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidencePreview",
     "signature": "export interface DraftCashEvidencePreview",
-    "startLine": 1657
+    "startLine": 1759
   },
   {
-    "endLine": 1668,
+    "endLine": 1770,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceResult",
     "signature": "export interface DraftCashEvidenceResult",
-    "startLine": 1663
+    "startLine": 1765
   },
   {
-    "endLine": 1682,
+    "endLine": 1784,
     "file": "src/lib/types.ts",
     "jsdoc": "Persistence mirror; these records are inactive and never represent spendable cash.",
     "kind": "InterfaceDeclaration",
     "name": "AccountOpeningStatement",
     "signature": "export interface AccountOpeningStatement",
-    "startLine": 1671
+    "startLine": 1773
   },
   {
-    "endLine": 1694,
+    "endLine": 1796,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidence",
     "signature": "export interface DraftCashEvidence",
-    "startLine": 1684
+    "startLine": 1786
   },
   {
-    "endLine": 1701,
+    "endLine": 1803,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceBalance",
     "signature": "export interface DraftCashEvidenceBalance",
-    "startLine": 1696
+    "startLine": 1798
   },
   {
-    "endLine": 1710,
+    "endLine": 1812,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashEvidenceDecision",
     "signature": "export interface DraftCashEvidenceDecision",
-    "startLine": 1703
+    "startLine": 1805
   },
   {
-    "endLine": 1717,
+    "endLine": 1819,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningCashBalance",
     "signature": "export interface OpeningCashBalance",
-    "startLine": 1712
+    "startLine": 1814
   },
   {
-    "endLine": 1733,
+    "endLine": 1835,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashOperation",
     "signature": "export interface DraftCashOperation",
-    "startLine": 1719
+    "startLine": 1821
   },
   {
-    "endLine": 1742,
+    "endLine": 1844,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashPosting",
     "signature": "export interface DraftCashPosting",
-    "startLine": 1735
+    "startLine": 1837
   },
   {
-    "endLine": 1756,
+    "endLine": 1858,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftManualTrade",
     "signature": "export interface DraftManualTrade",
-    "startLine": 1744
+    "startLine": 1846
   },
   {
-    "endLine": 1769,
+    "endLine": 1871,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashRevision",
     "signature": "export interface DraftCashRevision",
-    "startLine": 1758
+    "startLine": 1860
   },
   {
-    "endLine": 1779,
+    "endLine": 1881,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftCashRevisionPosting",
     "signature": "export interface DraftCashRevisionPosting",
-    "startLine": 1771
+    "startLine": 1873
   },
   {
-    "endLine": 1786,
+    "endLine": 1888,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "DraftOperationTradeLink",
     "signature": "export interface DraftOperationTradeLink",
-    "startLine": 1781
+    "startLine": 1883
   },
   {
-    "endLine": 1795,
+    "endLine": 1897,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningParcelBalance",
     "signature": "export interface OpeningParcelBalance",
-    "startLine": 1788
+    "startLine": 1890
   },
   {
-    "endLine": 1830,
+    "endLine": 1932,
     "file": "src/lib/types.ts",
     "jsdoc": "",
     "kind": "InterfaceDeclaration",
     "name": "OpeningPreview",
     "signature": "export interface OpeningPreview",
-    "startLine": 1797
+    "startLine": 1899
   }
 ]

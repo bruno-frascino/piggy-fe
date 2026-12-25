@@ -40,10 +40,19 @@ beforeEach(() => {
 });
 
 describe('ScreenerView', () => {
-  it('shows the Discover tab (filters form) by default', () => {
+  it('keeps symbol discovery and watchlists available while advanced filters are disabled', () => {
     render(<ScreenerView />);
 
     expect(screen.getByRole('button', { name: 'Search' })).toBeInTheDocument();
+    expect(
+      screen.getByPlaceholderText('Symbol or company name')
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        /market-cap, dividend, sector and industry filters are paused/i
+      )
+    ).toBeInTheDocument();
+    expect(screen.queryByRole('group', { name: 'Search mode' })).toBeNull();
     expect(screen.getByRole('group', { name: 'Screener view' })).toHaveClass(
       'segmented-control'
     );

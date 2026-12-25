@@ -127,9 +127,9 @@
       "types": [
         {
           "col": 18,
-          "line": 77,
+          "line": 78,
           "name": "ExchangeDefinition",
-          "pos": 2676
+          "pos": 2750
         }
       ],
       "unlisted": [],
@@ -191,15 +191,15 @@
       "exports": [
         {
           "col": 14,
-          "line": 1662,
+          "line": 1671,
           "name": "useDeleteTaxReport",
-          "pos": 47657
+          "pos": 47948
         },
         {
           "col": 14,
-          "line": 1788,
+          "line": 1797,
           "name": "useUpcomingDividends",
-          "pos": 50848
+          "pos": 51139
         }
       ],
       "file": "src/hooks/api.ts",
@@ -614,98 +614,122 @@
         {
           "col": 18,
           "line": 1485,
-          "name": "DraftCashEvidenceComparison",
+          "name": "AccountValuationIssue",
           "pos": 35814
         },
         {
           "col": 18,
           "line": 1496,
+          "name": "AccountValuationHolding",
+          "pos": 36035
+        },
+        {
+          "col": 18,
+          "line": 1537,
+          "name": "KrakenQuoteObservation",
+          "pos": 37024
+        },
+        {
+          "col": 18,
+          "line": 1562,
+          "name": "AccountValuationCash",
+          "pos": 37613
+        },
+        {
+          "col": 18,
+          "line": 1587,
+          "name": "DraftCashEvidenceComparison",
+          "pos": 38345
+        },
+        {
+          "col": 18,
+          "line": 1598,
           "name": "DraftCashEvidenceRecord",
-          "pos": 36065
+          "pos": 38596
         },
         {
           "col": 18,
-          "line": 1524,
+          "line": 1626,
           "name": "DraftExecutionSnapshot",
-          "pos": 36764
+          "pos": 39295
         },
         {
           "col": 18,
-          "line": 1535,
+          "line": 1637,
           "name": "DraftExecutionAudit",
-          "pos": 36967
+          "pos": 39498
         },
         {
           "col": 18,
-          "line": 1671,
+          "line": 1773,
           "name": "AccountOpeningStatement",
-          "pos": 40574
+          "pos": 43105
         },
         {
           "col": 18,
-          "line": 1684,
+          "line": 1786,
           "name": "DraftCashEvidence",
-          "pos": 40833
+          "pos": 43364
         },
         {
           "col": 18,
-          "line": 1696,
+          "line": 1798,
           "name": "DraftCashEvidenceBalance",
-          "pos": 41061
+          "pos": 43592
         },
         {
           "col": 18,
-          "line": 1703,
+          "line": 1805,
           "name": "DraftCashEvidenceDecision",
-          "pos": 41182
+          "pos": 43713
         },
         {
           "col": 18,
-          "line": 1712,
+          "line": 1814,
           "name": "OpeningCashBalance",
-          "pos": 41359
+          "pos": 43890
         },
         {
           "col": 18,
-          "line": 1719,
+          "line": 1821,
           "name": "DraftCashOperation",
-          "pos": 41475
+          "pos": 44006
         },
         {
           "col": 18,
-          "line": 1735,
+          "line": 1837,
           "name": "DraftCashPosting",
-          "pos": 41796
+          "pos": 44327
         },
         {
           "col": 18,
-          "line": 1744,
+          "line": 1846,
           "name": "DraftManualTrade",
-          "pos": 41946
+          "pos": 44477
         },
         {
           "col": 18,
-          "line": 1758,
+          "line": 1860,
           "name": "DraftCashRevision",
-          "pos": 42196
+          "pos": 44727
         },
         {
           "col": 18,
-          "line": 1771,
+          "line": 1873,
           "name": "DraftCashRevisionPosting",
-          "pos": 42468
+          "pos": 44999
         },
         {
           "col": 18,
-          "line": 1781,
+          "line": 1883,
           "name": "DraftOperationTradeLink",
-          "pos": 42642
+          "pos": 45173
         },
         {
           "col": 18,
-          "line": 1788,
+          "line": 1890,
           "name": "OpeningParcelBalance",
-          "pos": 42773
+          "pos": 45304
         }
       ],
       "unlisted": [],

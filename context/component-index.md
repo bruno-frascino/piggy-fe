@@ -41,6 +41,12 @@
 - API hooks used: useAccountSplitHistory, useHoldings, usePostAccountSplit, useReverseAccountSplit
 - Other hooks used: useMemo, useNetworkStatus, useState
 
+## `AccountValuationDialog`
+
+- File: [src/components/AccountValuationDialog.tsx](../src/components/AccountValuationDialog.tsx) (212 lines)
+- API hooks used: useAccountValuation
+- Other hooks used: useNetworkStatus, usePrivacy
+
 ## `LocalHolding`
 
 - File: [src/components/AddHoldingsDialog.tsx](../src/components/AddHoldingsDialog.tsx) (848 lines)
@@ -88,7 +94,7 @@
 
 ## `ExchangeDefinition`
 
-- File: [src/components/DashboardView.tsx](../src/components/DashboardView.tsx) (1018 lines)
+- File: [src/components/DashboardView.tsx](../src/components/DashboardView.tsx) (1038 lines)
 - API hooks used: useCloseAccount, useCreateAccount, useDeleteAccount, useReopenAccount, useTradingAccounts, useUpdateAccount
 - Other hooks used: useAccountSelection, useEffect, useExchangeDiscovery, useId, useMemo, useNetworkStatus, usePrivacy, useState, useTheme
 
@@ -346,11 +352,12 @@
 
 ## `ScreenerFiltersForm`
 
-- File: [src/components/ScreenerFiltersForm.tsx](../src/components/ScreenerFiltersForm.tsx) (299 lines)
+- File: [src/components/ScreenerFiltersForm.tsx](../src/components/ScreenerFiltersForm.tsx) (304 lines)
 - API hooks used: useCreateSavedScreen, useDeleteSavedScreen, useSavedScreens
 - Other hooks used: useState, useToast
 - Props:
   - `onSearch: (filters: ScreenerFilters) => void`
+  - `advancedFeaturesEnabled: boolean`
   - `pending?: boolean`
   - `disabled?: boolean`
 
@@ -365,7 +372,7 @@
 
 ## `ScreenerView`
 
-- File: [src/components/ScreenerView.tsx](../src/components/ScreenerView.tsx) (115 lines)
+- File: [src/components/ScreenerView.tsx](../src/components/ScreenerView.tsx) (125 lines)
 - API hooks used: useScreener
 - Other hooks used: useEffect, useState
 

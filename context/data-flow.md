@@ -8,6 +8,7 @@
 | `['account-trade-capability', accountId, effectiveDate]` | useAccountTradeCapability | — |
 | `['account-trade-capability', accountId]` | useConfirmOpeningStatement, usePostAccountTrade, useCorrectLiveFxConversion, usePostAccountFxConversion | useConfirmOpeningStatement, usePostAccountTrade, useCorrectLiveFxConversion, usePostAccountFxConversion |
 | `['account-trade-capability', id]` | useCorrectLiveCashTransfer, usePostAccountCashTransfer | useCorrectLiveCashTransfer, usePostAccountCashTransfer |
+| `['account-valuation', accountId]` | useAccountValuation | — |
 | `['cash-transfer-review', accountId, operationId]` | useLiveCashTransferReview | — |
 | `['cash-transfer-review', accountId]` | useCorrectLiveFxConversion, usePostAccountFxConversion | useCorrectLiveFxConversion, usePostAccountFxConversion |
 | `['cash-transfer-review', id]` | useCorrectLiveCashTransfer | useCorrectLiveCashTransfer |

@@ -18,6 +18,7 @@ import type { ScreenerFilters } from '@/lib/types';
 
 interface ScreenerFiltersFormProps {
   onSearch: (filters: ScreenerFilters) => void;
+  advancedFeaturesEnabled: boolean;
   pending?: boolean;
   disabled?: boolean;
 }
@@ -33,10 +34,13 @@ const INDUSTRY_OPTIONS = SCREENER_INDUSTRIES.map(i => ({ label: i, value: i }));
 /** Toggles between a plain symbol/name lookup and fundamental-criteria filtering (market cap, dividend, sector, industry) — the two are mutually exclusive on the backend. */
 export default function ScreenerFiltersForm({
   onSearch,
+  advancedFeaturesEnabled,
   pending,
   disabled,
 }: ScreenerFiltersFormProps) {
-  const [mode, setMode] = useState<'symbol' | 'filters'>('filters');
+  const [mode, setMode] = useState<'symbol' | 'filters'>(
+    advancedFeaturesEnabled ? 'filters' : 'symbol'
+  );
   const [symbol, setSymbol] = useState('');
   const [marketCapMin, setMarketCapMin] = useState<number | null>(null);
   const [marketCapMax, setMarketCapMax] = useState<number | null>(null);
@@ -58,7 +62,7 @@ export default function ScreenerFiltersForm({
   const [saveName, setSaveName] = useState('');
 
   function buildCurrentFilters(): ScreenerFilters {
-    if (mode === 'symbol') {
+    if (!advancedFeaturesEnabled || mode === 'symbol') {
       return symbol.trim() ? { symbol: symbol.trim() } : {};
     }
     return {
@@ -86,7 +90,7 @@ export default function ScreenerFiltersForm({
     if (filters.symbol) {
       setMode('symbol');
       setSymbol(filters.symbol);
-    } else {
+    } else if (advancedFeaturesEnabled) {
       setMode('filters');
       setMarketCapMin(filters.marketCapMin ?? null);
       setMarketCapMax(filters.marketCapMax ?? null);
@@ -95,7 +99,7 @@ export default function ScreenerFiltersForm({
       setSector(filters.sector ?? null);
       setIndustry(filters.industry ?? null);
     }
-    onSearch(filters);
+    if (filters.symbol || advancedFeaturesEnabled) onSearch(filters);
   }
 
   function handleApplySavedScreen(id: string | null) {
@@ -139,10 +143,9 @@ export default function ScreenerFiltersForm({
       <div className='flex flex-wrap items-center gap-2'>
         <Dropdown
           value={selectedSavedScreenId}
-          options={(savedScreens ?? []).map(s => ({
-            label: s.name,
-            value: s.id,
-          }))}
+          options={(savedScreens ?? [])
+            .filter(s => advancedFeaturesEnabled || Boolean(s.filters.symbol))
+            .map(s => ({ label: s.name, value: s.id }))}
           onChange={e => handleApplySavedScreen(e.value)}
           placeholder='Saved screens'
           showClear
@@ -169,16 +172,18 @@ export default function ScreenerFiltersForm({
         />
       </div>
 
-      <SelectButton
-        value={mode}
-        onChange={e => e.value && setMode(e.value)}
-        options={SEARCH_MODES}
-        className='segmented-control self-start'
-        aria-label='Search mode'
-        disabled={disabled}
-      />
+      {advancedFeaturesEnabled && (
+        <SelectButton
+          value={mode}
+          onChange={e => e.value && setMode(e.value)}
+          options={SEARCH_MODES}
+          className='segmented-control self-start'
+          aria-label='Search mode'
+          disabled={disabled}
+        />
+      )}
 
-      {mode === 'symbol' ? (
+      {!advancedFeaturesEnabled || mode === 'symbol' ? (
         <InputText
           value={symbol}
           onChange={e => setSymbol(e.target.value)}

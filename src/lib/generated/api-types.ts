@@ -3750,6 +3750,183 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/accounts/{id}/valuation": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Read an AUD account valuation with explicit provenance gates
+         * @description Replays a current, complete confirmed cash ledger under the account lock. ASX AUD equities/ETFs use identity-verified Yahoo regular-session quotes at most 20 minutes old within the verified 2026-2027 ASX calendar; unverified session closes remain unavailable. Kraken AUD and USD crypto uses matching public exchange trades no more than 20 minutes old. USD holdings and non-AUD cash use dated RBA observations no more than three NSW publication business days old within the verified 2026-2027 calendar. Other markets remain unavailable. Providers run outside the lock; source, opening statement, audit revision, holdings and cash are rechecked, and quotes are reassessed after the final check. Missing, stale or unverifiable data leaves affected values and totals null; rejected observation metadata is retained. This does not save a snapshot or activate an account.
+         */
+        get: {
+            parameters: {
+                query?: never;
+                header?: never;
+                path: {
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description AUD valuation with complete or incomplete status. */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/json": {
+                            data: {
+                                accountId: string;
+                                cash: {
+                                    currency: string;
+                                    endingAmount: string;
+                                    /** @description Dated RBA provenance retained even when stale or outside verified calendar coverage. Only CURRENT observations permit conversion; rates and converted cash round half-up to 12 decimal places. */
+                                    fxObservation: {
+                                        ageBusinessDays: number | null;
+                                        /** @enum {string} */
+                                        calendarVersion: "rba-nsw-2026-2027-v1";
+                                        currency: string;
+                                        foreignUnitsPerAud: string;
+                                        /** @enum {string} */
+                                        freshness: "CURRENT" | "STALE" | "CALENDAR_UNAVAILABLE";
+                                        /** Format: date */
+                                        observationDate: string;
+                                        rateToAud: string;
+                                        /** Format: date-time */
+                                        retrievedAt: string;
+                                        /** @enum {string} */
+                                        source: "RBA";
+                                        /** Format: uri */
+                                        sourceUrl: string;
+                                    } | null;
+                                    fxRateToAud: string | null;
+                                    /** @enum {string|null} */
+                                    fxSource: "IDENTITY" | "RBA" | "FMP_FALLBACK" | "YAHOO_FALLBACK" | null;
+                                    valueAud: string | null;
+                                }[];
+                                /**
+                                 * Format: date-time
+                                 * @description Account snapshot check timestamp; not a price or FX observation timestamp.
+                                 */
+                                checkedAt: string;
+                                /** @enum {string} */
+                                completeness: "COMPLETE" | "INCOMPLETE";
+                                holdings: {
+                                    assetId: string;
+                                    /** @description Dated RBA provenance retained even when stale or outside verified calendar coverage. Only CURRENT observations permit conversion. */
+                                    fxObservation: {
+                                        ageBusinessDays: number | null;
+                                        /** @enum {string} */
+                                        calendarVersion: "rba-nsw-2026-2027-v1";
+                                        currency: string;
+                                        foreignUnitsPerAud: string;
+                                        /** @enum {string} */
+                                        freshness: "CURRENT" | "STALE" | "CALENDAR_UNAVAILABLE";
+                                        /** Format: date */
+                                        observationDate: string;
+                                        rateToAud: string;
+                                        /** Format: date-time */
+                                        retrievedAt: string;
+                                        /** @enum {string} */
+                                        source: "RBA";
+                                        /** Format: uri */
+                                        sourceUrl: string;
+                                    } | null;
+                                    fxRateToAud: string | null;
+                                    /** @enum {string|null} */
+                                    fxSource: "IDENTITY" | "RBA" | "FMP_FALLBACK" | "YAHOO_FALLBACK" | null;
+                                    localCurrency: string;
+                                    positionCount: number;
+                                    quantity: string;
+                                    /** @description Dated last-trade provenance, not an official ASX close. Only CURRENT observations can be used. Converted holdings round half-up to 12 decimal places. ASX observations additionally include sessionDate, providerMarketState and calendarVersion. */
+                                    quoteObservation: {
+                                        /** @enum {string} */
+                                        calendarVersion?: "asx-cash-2026-2027-v1";
+                                        /** @enum {string} */
+                                        currency: "AUD" | "USD";
+                                        /** @enum {string} */
+                                        exchange: "ASX" | "KRAKEN";
+                                        /** @enum {string} */
+                                        freshness: "CURRENT" | "STALE" | "SESSION_CLOSE_UNVERIFIED" | "MARKET_TRANSITION" | "CALENDAR_UNAVAILABLE";
+                                        /** Format: date-time */
+                                        observedAt: string;
+                                        price: string;
+                                        providerMarketState?: string;
+                                        /** Format: date-time */
+                                        retrievedAt: string;
+                                        /** Format: date */
+                                        sessionDate?: string;
+                                        /** @enum {string} */
+                                        source: "YAHOO" | "KRAKEN";
+                                        /** Format: uri */
+                                        sourceUrl: string;
+                                        symbol: string;
+                                    } | null;
+                                    symbol: string;
+                                    unitPriceLocal: string | null;
+                                    /** @enum {string|null} */
+                                    unitPriceSource: "FMP" | "YAHOO" | "KRAKEN" | "YAHOO_FALLBACK" | "CRYPTO_PROVIDERS" | null;
+                                    valueAud: string | null;
+                                }[];
+                                issues: {
+                                    /** @enum {string} */
+                                    code: "CASH_NOT_FUNDED" | "QUOTE_UNAVAILABLE" | "FX_UNAVAILABLE" | "FX_STALE" | "FX_CALENDAR_UNAVAILABLE";
+                                    message: string;
+                                    sourceId: string | null;
+                                }[];
+                                /** @enum {string} */
+                                methodologyVersion: "aud-live-account-valuation-v1";
+                                /** @enum {string} */
+                                reportingCurrency: "AUD";
+                                sourceFingerprint: string;
+                                totalCashAud: string | null;
+                                totalHoldingsAud: string | null;
+                                totalValueAud: string | null;
+                                /**
+                                 * Format: date
+                                 * @description Australia/Sydney calendar date.
+                                 */
+                                valuationDate: string;
+                            };
+                            success: boolean;
+                        };
+                    };
+                };
+                /** @description Authentication required. */
+                401: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description Owned account not found. */
+                404: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+                /** @description Account is demo, archived, legacy, its source/cash review is incomplete, or its snapshot changed while fetching market observations. */
+                409: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content?: never;
+                };
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/auth/forgot-password": {
         parameters: {
             query?: never;

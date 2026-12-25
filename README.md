@@ -110,42 +110,14 @@ Resume from its current status register, not from older historical progress note
   historical dependency protection.
 - **Tax and current results:** voided effects are excluded from holdings, disposals and current
   CGT/statistics. Already generated PDFs remain unchanged; affected reports may need regeneration.
-- **Stock splits/consolidations (foundation only):** there is no posting form or corporate-action
-  history UI yet. Positions with a stop loss and retained split history show a separate review icon.
-  Their saved stop price is unchanged, and stop monitoring is unavailable until split-aware review
-  and resumption are implemented. Drawdown and run-up are also unavailable for positions with
-  retained relevant split history, including reversals, until split-aware price history is
-  supported; existing recorded values are preserved. Backend CGT, parcel recomputation and
-  opening/source inventory replay validated retained split effects without rewriting acquisitions or
-  creating cash. Source fingerprints include split evidence. Proposed-sale timeline checks and
-  historical reinvestment entitlement now use the same inventory reader. Validated split history
-  permits coordinated manual trades, post-split corrections/voids, and pre-split price/fee or
-  cash-sequence corrections that preserve the original date and quantity. Pre-split voids and
-  date/quantity changes remain blocked. It also permits audited cash-only operations,
-  statement-income receipts/corrections, and dividend reinvestments with paired
-  corrections/reversal. Reinvestment entitlement uses split-adjusted holdings and new acquisitions
-  must follow the split date. Paired corrections of earlier reinvestments must preserve acquisition
-  date and quantity; changing either or reversing the reinvestment requires dependent splits to be
-  reversed first. Audited retained splits now advance the shared backend audit/source chain without
-  cash operations; staged records are not silently adopted. Cash review remains incomplete even with
-  a current source. Backend realized-trade statistics now use validated split-adjusted parcel cost
-  fractions. The positions read response also supplies validated remaining units, cost basis, fees
-  and average unit cost; holdings and return calculations use these without rewriting original
-  acquisition values. Saved tax-report revisions remain append-only: recalculation creates a new
-  revision without changing its predecessor. The backend also has an internal terminal retroactive
-  reversal: original action/effects remain retained, and affected quantities are restored only when
-  no later active split or same/later affected-parcel sale depends on it. Later statement-backed
-  income receipts and their cash postings remain unchanged; receipt corrections/reversals use their
-  separate audited flow. Corrected actions can reuse the source/date with a new idempotency key;
-  split reversal itself changes no cash or acquisition records. Broader historical protections
-  remain. The internal locked writer and reversal have no posting/history API or UI. Valid audited
-  split history now allows coordinated manual BUY/SELL trades using split-adjusted parcel inventory
-  and shared cash/audit replay; BUYs on or before an active split date are blocked to protect
-  retained parcel effects. Audited deposits/withdrawals, same-account FX, paired cash transfers,
-  statement-supported income receipts/corrections, and paired dividend-reinvestment workflows also
-  validate the shared split/cash audit chain. Income eligibility uses split-adjusted historical
-  holdings on the entitlement date. Cash review remains incomplete; imports, legacy financial edits,
-  moves and deletion remain blocked.
+- **Stock splits/consolidations:** eligible real ledger accounts have statement-supported posting,
+  retained history and guarded terminal reversal. Split effects are replayed without rewriting
+  acquisitions or creating cash. Affected stops require explicit price review before monitoring
+  resumes; prices are never adjusted automatically. A subsequent split or reversal requires another
+  review. Drawdown and run-up remain unavailable for affected parcels until a compatible historical
+  price basis is verified. Cash-completeness and opening confirmation remain gated for retained
+  split history, as do unsupported imports and legacy financial mutations. See the shared plan for
+  the detailed dependency restrictions.
 
 Live writes require a confirmed opening statement and active real ledger; the explicit reviewed
 confirmation flow is the only user-facing way to enable one eligible real account. Saving a draft,
@@ -154,10 +126,25 @@ review can also inspect archived ledger accounts. Legacy/demo accounts retain ex
 demos remain excluded from real aggregates and tax. Imported voids, financial moves and
 protected-record deletion remain blocked.
 
-Next: complete broader historical protections and the release-gate review before exposing the
-approved stock-split/consolidation posting and history slice. No corporate-action UI or posting is
-available yet. Sourced valuations and TWR/XIRR follow later. Existing portfolio curves and trading
-statistics must not be described as cash-inclusive accounting-backed returns.
+Next: extend market quote provenance/exchange calendars and complete verified FX fallback coverage
+for the in-progress live valuation prototype before release. Current safeguards reject incomplete or
+stale cash sources. Non-AUD cash can use dated RBA observations no more than three NSW publication
+business days old, within the verified 2026-2027 calendar. The dialog discloses observation dates
+and freshness, retaining stale metadata without converting it. FX is fetched outside account locks
+and the snapshot is rechecked afterwards. ASX AUD equities/ETFs now support identity-verified Yahoo
+intraday quotes up to 20 minutes old during verified continuous sessions, with a bounded 2026-2027
+ASX calendar. The dialog shows actual quote, retrieval and check times, rejected observation status,
+refresh and cached/offline warnings. Kraken crypto holdings quoted directly in AUD or USD can use a
+matching exchange trade no more than 20 minutes old, with trade and retrieval times shown. USD
+holdings additionally require current dated RBA FX, with its provenance shown separately;
+unavailable or stale sources leave the AUD value unavailable. Other crypto venues are not yet
+supported. ASX closed sessions/auctions, other markets, missing RBA currencies (including BRL),
+stale FX and unknown calendars remain unavailable rather than guessing; eligible cash-only totals
+can be complete. Available component subtotals are not presented as a complete account total. ASX
+session closes are deferred pending an affordable source with verified coverage, closing-price
+semantics and product/display rights; no paid subscription is assumed. Sourced historical valuations
+and TWR/XIRR follow later. Existing portfolio curves and trading statistics must not be described as
+cash-inclusive accounting-backed returns.
 
 After foundation increments 1-6 are complete, review the whole application's UI, layout and user
 experience before adding decision tools. The review should cover navigation and discoverability,
@@ -204,9 +191,13 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ### Environment variables
 
-| Variable              | Purpose                                                       |
-| --------------------- | ------------------------------------------------------------- |
-| `NEXT_PUBLIC_API_URL` | Base URL of `piggy-api` (default `http://localhost:4000/api`) |
+| Variable                                    | Purpose                                                         |
+| ------------------------------------------- | --------------------------------------------------------------- |
+| `NEXT_PUBLIC_API_URL`                       | Base URL of `piggy-api` (default `http://localhost:4000/api`)   |
+| `NEXT_PUBLIC_FMP_ADVANCED_FEATURES_ENABLED` | Show optional FMP-backed fundamentals filters (default `false`) |
+
+Only enable advanced FMP features when the backend's `FMP_ADVANCED_FEATURES_ENABLED` is also `true`
+and the configured plan and data-display rights permit them.
 
 ## Scripts
 

@@ -12,6 +12,9 @@ import PageHeader from '@/components/PageHeader';
 import { useScreener } from '@/hooks/api';
 import type { ScreenerFilters, ScreenerResult } from '@/lib/types';
 
+const advancedFeaturesEnabled =
+  process.env.NEXT_PUBLIC_FMP_ADVANCED_FEATURES_ENABLED === 'true';
+
 const TABS = [
   { label: 'Discover', value: 'discover' },
   { label: 'My Watchlists', value: 'watchlists' },
@@ -78,10 +81,17 @@ export default function ScreenerView() {
             <Card>
               <ScreenerFiltersForm
                 onSearch={setFilters}
+                advancedFeaturesEnabled={advancedFeaturesEnabled}
                 pending={isFetching}
                 disabled={!isOnline}
               />
             </Card>
+            {!advancedFeaturesEnabled && (
+              <Message
+                severity='info'
+                text='Market-cap, dividend, sector and industry filters are paused. Symbol search and watchlists remain available.'
+              />
+            )}
             {isError && (
               <Message
                 severity='error'

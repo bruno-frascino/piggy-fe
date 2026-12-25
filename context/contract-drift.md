@@ -222,6 +222,13 @@ In sync. ✅
 - `AccountSplitHistory`
 - `AccountSplitReversalInput`
 - `AccountSplitReversalResult`
+- `AccountValuationIssue`
+- `AccountValuationHolding`
+- `AsxQuoteObservation`
+- `KrakenQuoteObservation`
+- `ValuationFxObservation`
+- `AccountValuationCash`
+- `AccountValuation`
 - `DraftCashEvidenceComparison`
 - `DraftCashEvidenceRecord`
 - `DraftSaleCorrectionInput`

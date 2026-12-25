@@ -35,6 +35,7 @@ import LiveIncomeReceiptDialog from '@/components/LiveIncomeReceiptDialog';
 import LiveReinvestmentDialog from '@/components/LiveReinvestmentDialog';
 import LiveCashReviewDialog from '@/components/LiveCashReviewDialog';
 import AccountSplitDialog from '@/components/AccountSplitDialog';
+import AccountValuationDialog from '@/components/AccountValuationDialog';
 import { Line } from 'react-chartjs-2';
 import {
   Chart as ChartJS,
@@ -132,6 +133,8 @@ export default function DashboardView() {
   const [cashReviewAccount, setCashReviewAccount] =
     useState<TradingAccount | null>(null);
   const [splitAccount, setSplitAccount] = useState<TradingAccount | null>(null);
+  const [valuationAccount, setValuationAccount] =
+    useState<TradingAccount | null>(null);
   const [accountActionDialog, setAccountActionDialog] = useState<{
     action: 'close' | 'delete';
     account: TradingAccount;
@@ -480,6 +483,15 @@ export default function DashboardView() {
               <>
                 {!selectedAccount.isDemo && (
                   <Button
+                    label='Live AUD valuation'
+                    icon='pi pi-chart-line'
+                    outlined
+                    disabled={!online}
+                    onClick={() => setValuationAccount(selectedAccount)}
+                  />
+                )}
+                {!selectedAccount.isDemo && (
+                  <Button
                     label='Stock splits'
                     icon='pi pi-arrows-h'
                     outlined
@@ -587,6 +599,14 @@ export default function DashboardView() {
           accountId={splitAccount.id}
           accountName={splitAccount.name}
           onHide={() => setSplitAccount(null)}
+        />
+      )}
+      {valuationAccount && (
+        <AccountValuationDialog
+          key={valuationAccount.id}
+          accountId={valuationAccount.id}
+          accountName={valuationAccount.name}
+          onHide={() => setValuationAccount(null)}
         />
       )}
 
